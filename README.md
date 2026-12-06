@@ -53,7 +53,7 @@ Keep the worksheet private. Bring it to a patent attorney **after** the attorney
 ## Install
 
 **Claude (claude.ai or the Claude desktop app)**
-1. Download `invention-screener.zip` from the `dist/` folder or the latest release.
+1. Download [invention-screener.zip](https://github.com/Tchlaw/Invention-Screener/raw/main/dist/invention-screener.zip) (direct download).
 2. Add it as a skill in Claude's settings. Skills must be enabled for your account.
 3. Start a chat and say: *"Screen my invention"* or *"Help me find what's patentable in what we've built."*
 
