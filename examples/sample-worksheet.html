@@ -102,6 +102,37 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 .gap{color:var(--muted);font-style:italic}
 @media print{.conf{background:#fff;color:var(--ink);border:2px solid var(--ink)}.conf strong{color:var(--ink)}}
 .badges:has(> :only-child){grid-template-columns:1fr}
+
+/* v1.3 simple view */
+.outlook{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.ocard{border-radius:24px;padding:28px;display:grid;gap:10px;align-content:start}
+.ocard .label{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.ocard .big{font-size:44px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.ocard p{font-size:16px;line-height:24px}
+.ocard small{font-size:13px;line-height:18px;opacity:.85}
+.o-high{background:var(--green-soft);color:var(--green)}
+.o-med{background:var(--yellow-soft);color:var(--yellow)}
+.o-low{background:var(--red-soft);color:var(--red)}
+.o-na{background:var(--na-soft);color:var(--na)}
+.ocard p,.ocard li{color:var(--ink)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.checks li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.ic{width:28px;height:28px;border-radius:9999px;display:grid;place-items:center;font-weight:700;font-size:15px}
+.ic-yes{background:var(--green-soft);color:var(--green)}
+.ic-some{background:var(--yellow-soft);color:var(--yellow)}
+.ic-no{background:var(--red-soft);color:var(--red)}
+.ic-unk{background:var(--na-soft);color:var(--na)}
+.checks strong{display:block}
+.checks span.d{color:var(--muted);font-size:15px;line-height:22px}
+details.full{display:grid;gap:32px}
+details.full > summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:12px 16px;justify-self:start;width:max-content}
+details.full > summary::-webkit-details-marker{display:none}
+details.full > summary::after{content:"+";font-size:18px;line-height:1}
+details.full[open] > summary::after{content:"–"}
+details.full[open] > summary{margin-bottom:32px}
+details.full > section, details.full > div{margin-bottom:32px}
+@media (max-width:680px){.outlook{grid-template-columns:1fr}.ocard .big{font-size:36px;line-height:40px}}
+@media print{details.full > summary{display:none}}
 </style>
 </head>
 <body>
@@ -125,13 +156,46 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 
   <p class="notice"><strong>What this is.</strong> A self-guided record produced by an AI tool in the user's own account, from the user's own answers. It is general information, not legal advice or a patentability opinion. No prior-art search was done, and no attorney has reviewed it. Ratings and timing notes are screening signals, not conclusions. Using the tool does not create an attorney-client relationship with Tchakerian Law.</p>
 
+
+
+  <section class="outlook" aria-label="Patent outlook">
+    <div class="ocard o-med">
+      <span class="label">Patent outlook</span>
+      <span class="big">Medium</span>
+      <p>There's a real technical idea here, but it's not yet clear how it differs from standard upload-resume tools, and there are no measured results. Pinning down both could move this up.</p>
+      <small>Based only on what you told us. No search of earlier patents or products was done, and a search could change this. This is not a legal opinion.</small>
+    </div>
+    <div class="ocard o-low">
+      <span class="label">Deadlines</span>
+      <span class="big" style="font-size:24px;line-height:30px">Talk to an attorney now</span>
+      <p>You filed a provisional yourselves about 10 months ago and haven't filed anything since. A follow-up filing that relies on it would generally be due around February 2027.</p>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s-checks">
+    <h2 id="s-checks">The quick answers</h2>
+    <ul class="checks">
+      <li><span class="ic ic-yes">✓</span><div><strong>Is it the kind of thing patents cover?</strong><span class="d">Yes. It improves how the software itself moves and merges data, a technical improvement rather than a business rule.</span></div></li><li><span class="ic ic-some">~</span><div><strong>Is it different from what's already out there?</strong><span class="d">Partly. It clearly beats a full re-sync, but how it differs from standard resumable uploads needs to be spelled out.</span></div></li><li><span class="ic ic-some">~</span><div><strong>Would an expert have come up with it easily?</strong><span class="d">Maybe not, but it needs proof. The standard approach overwrote edits in tests; measured numbers would make the case.</span></div></li><li><span class="ic ic-yes">✓</span><div><strong>Is it described well enough?</strong><span class="d">Yes. Clear steps, a worked example and two variations.</span></div></li><li><span class="ic ic-some">~</span><div><strong>Is it clear who owns it and who invented it?</strong><span class="d">Mostly. The founders came up with it, but one contractor's agreement may not hand the company ownership.</span></div></li><li><span class="ic ic-yes">✓</span><div><strong>Is it worth protecting?</strong><span class="d">Yes. It's core to the product, and a copy would be visible in a competitor's product.</span></div></li><li><span class="ic ic-no">✗</span><div><strong>Is there a clock running?</strong><span class="d">Yes, act soon. A provisional you filed yourselves about 10 months ago generally needs a follow-up filing within 12 months.</span></div></li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="s-do">
+    <h2 id="s-do">Do these 3 things next</h2>
+    <ol class="start">
+      <li><div><strong>Find the February 2026 provisional and check what it covered</strong><br><span class="muted">A follow-up filing would generally be due about 12 months after it, and it only covers what the provisional described.</span></div></li><li><div><strong>List what changed in the sync engine since then</strong><br><span class="muted">Later improvements may need their own filing.</span></div></li><li><div><strong>Measure before-and-after failure rates</strong><br><span class="muted">Numbers show the approach works better than the usual one.</span></div></li>
+    </ol>
+  </section>
+
+  <details class="full">
+    <summary>See the full worksheet</summary>
+
   <section class="card summary" aria-labelledby="s-snap">
-    <h2 id="s-snap">Snapshot</h2>
+    <h2 id="s-snap">Snapshot (detailed)</h2>
     <div class="badges">
-      <div class="badge readiness"><span class="label">Readiness</span><span class="value">Strong candidate to explore</span></div>
+      <div class="badge readiness"><span class="label">Readiness</span><span class="value">Promising: needs more detail</span></div>
       <div class="badge t-urgent"><span class="label">Timing</span><span class="value">Possible deadline soon: talk to an attorney now</span></div>
     </div>
-    <p>It's a technical improvement with a clear mechanism, a worked example and real business value. The open items are a sharper competitor comparison and measured results.</p>
+    <p>A technical improvement with a clear mechanism, a worked example and real business value. The open items are a sharper competitor comparison and measured results.</p>
     <p class="next"><strong>Most important next step:</strong> Talk to a patent attorney this month about the February 2026 provisional and the planned launch.</p>
   </section>
 
@@ -260,6 +324,8 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
   </section>
   
 
+  </details>
+
   <section class="cta" aria-labelledby="s-cta">
     <h2 id="s-cta">Want a patent attorney to review it?</h2>
     <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. Keep this worksheet private until you've spoken and conflicts have been cleared. Please don't email it ahead of time.</p>
@@ -270,9 +336,10 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
   <footer>
     <p><strong style="color:var(--ink)">Attorney advertising.</strong> This worksheet was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account. Ratings and timing notes reflect only the information the user entered and were produced by an AI model. They may be incomplete or wrong. No outcome is promised or implied. Patent rights depend on facts, prior art and law this tool does not evaluate. Rules differ outside the United States.</p>
     <address>Tchakerian Law · Shant Tchakerian, attorney responsible for this content<br>1146 N Central Ave #393, Glendale, CA 91202 · <a href="mailto:shant@tchakerianlaw.com">shant@tchakerianlaw.com</a> · <a href="https://tchakerianlaw.com/">tchakerianlaw.com</a></address>
-    <p>Invention Screener v1.2 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
+    <p>Invention Screener v1.3 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
   </footer>
 
 </main>
+<script>window.addEventListener("beforeprint",function(){document.querySelectorAll("details").forEach(function(d){d.open=true})});</script>
 </body>
 </html>

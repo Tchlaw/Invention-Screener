@@ -4,11 +4,12 @@
 
 Find promising inventions in what your team has built, understand what makes each one worth a closer look, and prepare for a more productive first conversation with patent counsel.
 
-Invention Screener is a free, self-guided AI skill for founders and inventors. It runs in your own AI assistant account and helps you do three things:
+Invention Screener is a free, self-guided AI skill for founders and inventors. It runs in your own AI assistant account and helps you do four things:
 
 1. **Find candidate inventions** in what your team has built: what was hardest to make work, where standard tools fell short, and what you built that customers never see.
 2. **Screen one invention** on the factors a patent attorney would weigh. It flags possible filing deadlines the moment they come up.
-3. **Produce a private inventor worksheet** that captures how the invention works, how it differs from the closest alternatives, a worked example, who contributed, and the dates that matter. You bring the worksheet to a patent attorney, so the first meeting starts with substance instead of background.
+3. **Give a plain-language patent outlook** (High, Medium or Low, with the reasons why) and seven quick answers anyone can follow, such as "Is it the kind of thing patents cover?" and "Is there a clock running?"
+4. **Produce a private inventor worksheet** that captures how the invention works, how it differs from the closest alternatives, a worked example, who contributed, and the dates that matter. You bring the worksheet to a patent attorney, so the first meeting starts with substance instead of background.
 
 If you'd like something to share with a co-founder or investor, it can also produce an optional **summary** with technical details left out.
 
@@ -36,6 +37,7 @@ Built by [Tchakerian Law](https://tchakerianlaw.com/), fractional in-house IP co
 | | Private inventor worksheet | Shareable summary (optional) |
 |---|---|---|
 | Purpose | Your record, to bring to a patent attorney | Something to show a co-founder or investor |
+| Layout | Simple view on top (outlook, quick answers, next steps); full detail one click below | One page |
 | Technical details | Yes, in your own words | Left out |
 | Timing, ownership and inventorship issues | Yes | Left out unless you opt in |
 | Label | Private & confidential | "Technical details omitted. Review before sharing." |

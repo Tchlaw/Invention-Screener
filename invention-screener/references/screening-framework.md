@@ -208,12 +208,69 @@ Choose the level that fits best. Timing is reported separately and never changes
 
 | Level | Typical pattern |
 |---|---|
-| **Strong candidate to explore** | Eligibility Green, or Yellow leaning Green. Difference and non-obviousness Green or Yellow. Detail Green, or Yellow when only one component is under-described and the rest is clear. Value Green. |
+| **Strong candidate to explore** | No Red among eligibility, difference and non-obviousness, with at most one Yellow among them (the same test as a High outlook). Detail Green, or Yellow when only one component is under-described and the rest is clear. Value Green. |
 | **Promising: needs more detail** | Positive signals, but the detail or comparisons are thin. This is the most common result. Frame it positively: the gaps list is the to-do list. |
 | **Significant hurdles to discuss** | Eligibility, difference, non-obviousness or value rated Red. Explain that hurdles aren't necessarily dead ends; a narrower technical angle may exist. |
 | **Too early to screen** | Mostly "Not enough information," or no mechanism yet. |
 
 ---
+
+## Patent outlook (the simple view)
+
+The worksheet opens with a plain-language simple view: a **patent outlook**, a deadlines box, seven quick answers, and three next steps. The full worksheet sits underneath behind "See the full worksheet." Write the simple view for a busy executive or a smart 12th grader.
+
+### The outlook score (fixed rule)
+
+Derive it from the Factor 1–4 ratings, applying the rows in order. **Don't re-judge it.** The same ratings must always produce the same outlook.
+
+| # | Outlook | Class | Rule |
+|---|---|---|---|
+| 1 | **Not enough information yet** | o-na | Readiness is "Too early to screen," or two or more of Factors 1–4 are "Not enough information." |
+| 2 | **Low** | o-low | Factor 1, 2 or 3 is Red. |
+| 3 | **High** | o-high | No Red in Factors 1–3, at most one Yellow among them, and Factor 4 is Green (or Yellow only because a single component is under-described). |
+| 4 | **Medium** | o-med | Everything else. |
+
+The outlook covers only *whether it looks patentable*. Business value, ownership, inventorship and timing are **not** averaged in: they appear as their own quick answers, and timing gets its own box. A High outlook with an urgent deadline must show both, clearly.
+
+The outlook matches the readiness level in the full worksheet (Strong → High, Promising → Medium, Significant hurdles → Low, Too early → Not enough information yet), except when the readiness was driven by business value. That's fine, because the two measure different things. Make sure any difference is explained by business value, not by a different judgment of Factors 1–4.
+
+### Outlook wording
+
+- **The label is always "Patent outlook," never "patentability score," and never "patentable."** The caveat line in the template ("Based only on what you told us…") stays unchanged.
+- **OUTLOOK_WHY** is 1–2 sentences: the main reason, and the biggest thing that could change it. Examples:
+  - High: "It's a physical device that works in a new way, and it's clearly different from the closest products. The main gap: nothing has been built or tested yet."
+  - Medium: "There's a real technical idea here, but it's not yet clear how it differs from what's already out there. Naming the closest products could move this up."
+  - Low: "As described, it combines standard tools that each do their usual job, which is hard to patent. A narrower technical piece might still qualify."
+  - Not enough information yet: "We don't know enough yet about how it works. Answering the gaps below would let us give an outlook."
+
+### The seven quick answers
+
+Each gets an icon, the question exactly as written, and one plain sentence (under ~25 words).
+
+| # | Question | Source | Icon mapping |
+|---|---|---|---|
+| 1 | Is it the kind of thing patents cover? | Factor 1 | Green ✓ · Yellow ~ · Red ✗ · NA ? |
+| 2 | Is it different from what's already out there? | Factor 2 | same |
+| 3 | Would an expert have come up with it easily? | Factor 3 | Green ✓ ("probably not easily") · Yellow ~ · Red ✗ ("likely yes") · NA ? |
+| 4 | Is it described well enough? | Factor 4 | same as 1 |
+| 5 | Is it clear who owns it and who invented it? | Factors 5 + 6 (use the worse) | same as 1 |
+| 6 | Is it worth protecting? | Factor 7 | same as 1 |
+| 7 | Is there a clock running? | Factor 8 | Green ✓ ("no clock running") · Yellow ~ · Red ✗ ("yes, act soon") · NA ? |
+
+Icon classes: ✓ = ic-yes, ~ = ic-some, ✗ = ic-no, ? = ic-unk.
+
+### Deadlines box
+
+- **TIMING_BOX_CLASS:** o-high for t-ok, o-med for t-watch, o-low for t-urgent.
+- **TIMING_HEADLINE:** 2–6 words, such as "No clock running," "File before you show anyone," "Talk to an attorney soon" or "Talk to an attorney now."
+- **TIMING_PLAIN:** 1–2 sentences, with the same rules as the full timing section (no deadline stated as fact; dates only where "Earlier filings" allows).
+
+### Plain-language rules for the simple view
+
+- Use short sentences and everyday words.
+- Don't use these terms in the simple view: eligibility, non-obvious(ness), prior art, novelty, enablement, conception, assignment, §101, embodiment. Say "earlier patents and products," "came up with," "who owns it," and so on.
+- The "Do these 3 things next" items are the same as the top 3 gaps, rewritten in plain words, each starting with a verb.
+- Accuracy still wins: if a plain phrase would change the legal meaning, keep the accurate meaning and simplify the words around it.
 
 ## Writing the gaps list ("details to work out")
 
@@ -256,4 +313,5 @@ Then:
 | "You should file." / "You should file before launch." | "A question to bring to a patent attorney before your launch: whether to file anything first, and what it would need to cover." |
 | "Patents aren't the right tool for this." | "As described, the value is mainly in the business concept, which patents don't protect on their own. Whether there's a protectable technical angle, or whether other protection fits better, is worth asking an attorney." |
 | "Safe to share." | "Technical details omitted. Review before sharing." |
+| "Patentability score: High" / "This is patentable (High)." | "Patent outlook: High. Based only on what you told us…" |
 | "Tchakerian Law will get you a patent." | "Tchakerian Law can review this with you." |

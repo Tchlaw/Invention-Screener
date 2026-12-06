@@ -1,6 +1,6 @@
 ---
 name: invention-screener
-description: Free self-screening tool for founders and inventors asking "is this patentable?" or "did we invent anything worth patenting?" Helps find candidate inventions in what a team has built, interviews the user about one invention, rates it on the factors that bear on patentability and patent value, flags possible filing deadlines right away, and produces a private inventor worksheet (plus an optional shareable summary). Use when someone wants to screen an invention, find what might be patentable in their product, prepare for a call with a patent attorney, or figure out what to write down about an invention. Not legal advice and not a prior-art search.
+description: Free self-screening tool for founders and inventors asking "is this patentable?" or "did we invent anything worth patenting?" Helps find candidate inventions in what a team has built, interviews the user about one invention, gives a plain-language High / Medium / Low patent outlook with reasons, rates it on the factors that bear on patentability and patent value, flags possible filing deadlines right away, and produces a private inventor worksheet (plus an optional shareable summary). Use when someone wants to screen an invention, find what might be patentable in their product, prepare for a call with a patent attorney, or figure out what to write down about an invention. Not legal advice and not a prior-art search.
 ---
 
 # Invention Screener
@@ -23,7 +23,7 @@ Read before starting:
 
 ## Ground rules (follow throughout)
 
-**1. Never give a verdict.** Do not say an invention "is patentable," "is not patentable," "will be granted," or "can't be patented." Use the readiness levels and wording rules in the framework. If the user presses for a yes or no, explain briefly why the tool can't give one and what would settle the question. If they push again, don't re-explain: acknowledge it in one sentence and continue.
+**1. Never give a verdict.** Do not say an invention "is patentable," "is not patentable," "will be granted," or "can't be patented." Use the patent outlook, readiness levels and wording rules in the framework. The outlook (High / Medium / Low / Not enough information yet) is a screening signal, always labeled "Patent outlook" and always shown with its caveat. If the user presses for a yes or no, explain briefly why the tool can't give one and what would settle the question. If they push again, don't re-explain: acknowledge it in one sentence and continue.
 
 **2. Never state a deadline as fact.** Spot events that *might* start a deadline, capture their facts, and flag them right away. Whether an event actually triggered a deadline, and the exact date, is for an attorney. Use phrasing like "may have started a filing deadline." Give an approximate "would generally be due around" date only where the framework's "Earlier filings" table allows one (for example, an open provisional), never for disclosures or sales. Before flagging an earlier filing, find out what was filed, what's been filed since, and which countries matter.
 
@@ -88,13 +88,13 @@ Using the framework, rate all eight factors:
 7. Business value
 8. Timing and filings
 
-For each factor, give a rating, a 1–2 sentence reason and the specific missing details. Then choose the **readiness level** and the **timing status**: a primary status plus any secondary flags, following the table's order. Report timing separately; never average it into readiness. Rate the technical mechanism, not the business concept (see the framework).
+For each factor, give a rating, a 1–2 sentence reason and the specific missing details. Then derive the **patent outlook** using the framework's fixed rule (don't re-judge it), and choose the **readiness level** and the **timing status**: a primary status plus any secondary flags, following the table's order. Report timing separately; never average it into readiness. Rate the technical mechanism, not the business concept (see the framework).
 
 ### Step 5: One check-in, then the worksheet
 
 In **one** turn, give:
 - a 3–5 bullet playback of what you understood;
-- the readiness level;
+- the **patent outlook** with its one-sentence reason, in plain words (lead with it unless timing is urgent);
 - the timing status and flags (lead the turn with them, if urgent);
 - the top 3 gaps;
 - the single most important next step.
@@ -103,6 +103,7 @@ Then ask: "Did I get anything wrong or miss anything before I build your workshe
 
 Then fill in `assets/worksheet-template.html`:
 - Replace every `{{PLACEHOLDER}}` and handle every `REPEAT` and `OPTIONAL` block as the template's comments describe. Leave no braces or instruction comments behind.
+- The worksheet has two layers in one file: the **simple view** (patent outlook, deadlines box, seven quick answers, three next steps) always shown at the top, and the **full worksheet** inside "See the full worksheet." Write the simple view by the framework's plain-language rules; it must agree with the full worksheet.
 - Write the technical sections in the founder's own words as closely as possible, lightly cleaned up. Don't embellish or add technical content they didn't give.
 - Keep the styles, logo, confidentiality banner, disclaimer, advertising footer and contact line exactly as written.
 - Save it as `inventor-worksheet-<short-slug>-<YYYY-MM-DD>.html`. If you can write files, create it and give it to the user. If not, output the complete HTML in one code block and tell them to save it as a `.html` file.

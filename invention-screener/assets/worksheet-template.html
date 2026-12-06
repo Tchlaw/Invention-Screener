@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  INVENTION SCREENER: PRIVATE INVENTOR WORKSHEET TEMPLATE (v1.2)
+  INVENTION SCREENER: PRIVATE INVENTOR WORKSHEET TEMPLATE (v1.3)
   Instructions for the AI filling this in:
   - Replace every {{PLACEHOLDER}}. Escape &, < and > in user-supplied text.
   - REPEAT blocks are examples: repeat as needed, delete unused ones, and remove the REPEAT comments.
@@ -115,6 +115,37 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 .gap{color:var(--muted);font-style:italic}
 @media print{.conf{background:#fff;color:var(--ink);border:2px solid var(--ink)}.conf strong{color:var(--ink)}}
 .badges:has(> :only-child){grid-template-columns:1fr}
+
+/* v1.3 simple view */
+.outlook{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.ocard{border-radius:24px;padding:28px;display:grid;gap:10px;align-content:start}
+.ocard .label{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.ocard .big{font-size:44px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.ocard p{font-size:16px;line-height:24px}
+.ocard small{font-size:13px;line-height:18px;opacity:.85}
+.o-high{background:var(--green-soft);color:var(--green)}
+.o-med{background:var(--yellow-soft);color:var(--yellow)}
+.o-low{background:var(--red-soft);color:var(--red)}
+.o-na{background:var(--na-soft);color:var(--na)}
+.ocard p,.ocard li{color:var(--ink)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.checks li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.ic{width:28px;height:28px;border-radius:9999px;display:grid;place-items:center;font-weight:700;font-size:15px}
+.ic-yes{background:var(--green-soft);color:var(--green)}
+.ic-some{background:var(--yellow-soft);color:var(--yellow)}
+.ic-no{background:var(--red-soft);color:var(--red)}
+.ic-unk{background:var(--na-soft);color:var(--na)}
+.checks strong{display:block}
+.checks span.d{color:var(--muted);font-size:15px;line-height:22px}
+details.full{display:grid;gap:32px}
+details.full > summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:12px 16px;justify-self:start;width:max-content}
+details.full > summary::-webkit-details-marker{display:none}
+details.full > summary::after{content:"+";font-size:18px;line-height:1}
+details.full[open] > summary::after{content:"–"}
+details.full[open] > summary{margin-bottom:32px}
+details.full > section, details.full > div{margin-bottom:32px}
+@media (max-width:680px){.outlook{grid-template-columns:1fr}.ocard .big{font-size:36px;line-height:40px}}
+@media print{details.full > summary{display:none}}
 </style>
 </head>
 <body>
@@ -138,8 +169,47 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 
   <p class="notice"><strong>What this is.</strong> A self-guided record produced by an AI tool in the user's own account, from the user's own answers. It is general information, not legal advice or a patentability opinion. No prior-art search was done, and no attorney has reviewed it. Ratings and timing notes are screening signals, not conclusions. Using the tool does not create an attorney-client relationship with Tchakerian Law.</p>
 
+
+  <!-- ===== SIMPLE VIEW (always shown). Plain language, ~10th-grade reading level. No legal terms. ===== -->
+  <section class="outlook" aria-label="Patent outlook">
+    <div class="ocard {{OUTLOOK_CLASS}}">  <!-- o-high | o-med | o-low | o-na -->
+      <span class="label">Patent outlook</span>
+      <span class="big">{{OUTLOOK}}</span>  <!-- High | Medium | Low | Not enough information yet -->
+      <p>{{OUTLOOK_WHY}}</p>  <!-- 1–2 plain sentences: the main reason for the outlook, and the biggest thing that could change it. -->
+      <small>Based only on what you told us. No search of earlier patents or products was done, and a search could change this. This is not a legal opinion.</small>
+    </div>
+    <div class="ocard {{TIMING_BOX_CLASS}}">  <!-- o-high (no clock) | o-med (watch) | o-low (urgent) -->
+      <span class="label">Deadlines</span>
+      <span class="big" style="font-size:24px;line-height:30px">{{TIMING_HEADLINE}}</span>  <!-- e.g., "File before you show anyone", "Talk to an attorney soon", "No clock running" -->
+      <p>{{TIMING_PLAIN}}</p>  <!-- 1–2 plain sentences. Same rules as the full worksheet: no deadline stated as fact. -->
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s-checks">
+    <h2 id="s-checks">The quick answers</h2>
+    <ul class="checks">
+      <!-- REPEAT: exactly seven items, in this order. Icon: ic-yes ✓ (Green) | ic-some ~ (Yellow) | ic-no ✗ (Red) | ic-unk ? (Not enough info).
+           1 Is it the kind of thing patents cover? · 2 Is it different from what's already out there? · 3 Would an expert have come up with it easily? (✓ means "probably not easily")
+           4 Is it described well enough? · 5 Is it clear who owns it and who invented it? · 6 Is it worth protecting? · 7 Is there a clock running? (✓ means "no clock running") -->
+      <li><span class="ic {{CHECK_ICON_CLASS}}">{{CHECK_ICON}}</span><div><strong>{{CHECK_QUESTION}}</strong><span class="d">{{CHECK_ANSWER}}</span></div></li>
+      <!-- /REPEAT -->
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="s-do">
+    <h2 id="s-do">Do these 3 things next</h2>
+    <ol class="start">
+      <!-- REPEAT: exactly 3 items, plain language, each starting with a verb -->
+      <li><div><strong>{{DO_TITLE}}</strong><br><span class="muted">{{DO_WHY}}</span></div></li>
+      <!-- /REPEAT -->
+    </ol>
+  </section>
+
+  <details class="full">
+    <summary>See the full worksheet</summary>
+
   <section class="card summary" aria-labelledby="s-snap">
-    <h2 id="s-snap">Snapshot</h2>
+    <h2 id="s-snap">Snapshot (detailed)</h2>
     <div class="badges">
       <div class="badge readiness"><span class="label">Readiness</span><span class="value">{{READINESS_LEVEL}}</span></div>
       <div class="badge {{TIMING_CLASS}}"><span class="label">Timing</span><span class="value">{{TIMING_STATUS}}</span></div>
@@ -290,6 +360,8 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
   </section>
   <!-- /OPTIONAL -->
 
+  </details>
+
   <section class="cta" aria-labelledby="s-cta">
     <h2 id="s-cta">Want a patent attorney to review it?</h2>
     <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. Keep this worksheet private until you've spoken and conflicts have been cleared. Please don't email it ahead of time.</p>
@@ -300,9 +372,10 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
   <footer>
     <p><strong style="color:var(--ink)">Attorney advertising.</strong> This worksheet was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account. Ratings and timing notes reflect only the information the user entered and were produced by an AI model. They may be incomplete or wrong. No outcome is promised or implied. Patent rights depend on facts, prior art and law this tool does not evaluate. Rules differ outside the United States.</p>
     <address>Tchakerian Law · Shant Tchakerian, attorney responsible for this content<br>1146 N Central Ave #393, Glendale, CA 91202 · <a href="mailto:shant@tchakerianlaw.com">shant@tchakerianlaw.com</a> · <a href="https://tchakerianlaw.com/">tchakerianlaw.com</a></address>
-    <p>Invention Screener v1.2 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
+    <p>Invention Screener v1.3 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
   </footer>
 
 </main>
+<script>window.addEventListener("beforeprint",function(){document.querySelectorAll("details").forEach(function(d){d.open=true})});</script>
 </body>
 </html>
