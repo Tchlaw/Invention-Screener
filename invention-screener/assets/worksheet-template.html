@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<!--
+  INVENTION SCREENER: PRIVATE INVENTOR WORKSHEET TEMPLATE (v1.2)
+  Instructions for the AI filling this in:
+  - Replace every {{PLACEHOLDER}}. Escape &, < and > in user-supplied text.
+  - REPEAT blocks are examples: repeat as needed, delete unused ones, and remove the REPEAT comments.
+  - OPTIONAL blocks: keep or delete the whole block as its comment says, then remove the OPTIONAL comments.
+  - Rating classes: r-green | r-yellow | r-red | r-na  (labels: Green | Yellow | Red | Not enough info)
+  - Timing classes (see references/screening-framework.md): t-ok | t-watch | t-urgent
+  - This is the PRIVATE worksheet. Write the technical sections in the founder's own words. Don't add technical content they didn't give.
+  - Never state a deadline as fact: use "may", "generally", "confirm with an attorney".
+  - Do NOT change the styles, logo, notices, advertising footer or contact details.
+  - Remove all instruction comments, including this block, when done.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Private inventor worksheet: {{INVENTION_TITLE}}</title>
+<style>
+:root{
+  --bg:#faf9f5;--surface:#ffffff;--ink:#111111;--muted:#5a5a55;--line:#e3e1d8;
+  --accent:#173831;--accent-hover:#0f2823;--accent-soft:#e7eeea;--orange:#E0662A;
+  --green:#1f6b45;--green-soft:#e4f1e9;--yellow:#8a5a00;--yellow-soft:#fbf0d6;
+  --red:#a1361b;--red-soft:#fbe6df;--na:#5a5a55;--na-soft:#efeee8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance;letter-spacing:-0.02em}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:4px}
+.wrap{width:min(880px,100% - 48px);margin-inline:auto;padding-block:48px 64px;display:grid;gap:32px}
+.muted{color:var(--muted)}
+.eyebrow{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+
+/* Header */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--ink)}
+.brand svg{height:24px;width:auto}
+.title{display:grid;gap:8px}
+.title h1{font-size:40px;line-height:44px;font-weight:600;background:linear-gradient(90deg,#000,#666);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Notice */
+.notice{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 16px;font-size:14px;line-height:20px;color:var(--muted)}
+
+/* Cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 48px rgba(23,56,49,0.06)}
+.card h2{font-size:24px;line-height:30px;font-weight:600;margin-bottom:16px}
+.summary{display:grid;gap:20px}
+.summary .pitch{font-size:18px;line-height:28px;color:#2c2c2a}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.badge{border-radius:16px;padding:16px;display:grid;gap:4px}
+.badge .label{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;opacity:.8}
+.badge .value{font-size:20px;line-height:28px;font-weight:600}
+.badge.readiness{background:var(--accent);color:#fff}
+.next{border-left:3px solid var(--orange);padding-left:14px}
+
+/* Timing */
+.timing{border-radius:16px;padding:20px;display:grid;gap:8px}
+.t-ok{background:var(--green-soft);color:var(--green)}
+.t-watch{background:var(--yellow-soft);color:var(--yellow)}
+.t-urgent{background:var(--red-soft);color:var(--red)}
+.timing p{color:var(--ink)}
+
+/* Factors */
+.factors{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.factor{border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:10px;align-content:start;background:var(--surface)}
+.factor header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.factor h3{font-size:16px;line-height:24px;font-weight:600}
+.pill{font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:9999px;white-space:nowrap}
+.r-green{background:var(--green-soft);color:var(--green)}
+.r-yellow{background:var(--yellow-soft);color:var(--yellow)}
+.r-red{background:var(--red-soft);color:var(--red)}
+.r-na{background:var(--na-soft);color:var(--na)}
+.factor p{font-size:14px;line-height:20px}
+.factor ul{margin:0;padding-left:18px;font-size:14px;line-height:20px;color:var(--muted)}
+.factor .gaps-label{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em}
+
+/* Lists */
+ol.start{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+ol.start li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+ol.start li::before{content:counter(s);width:32px;height:32px;border-radius:9999px;background:var(--accent-soft);color:var(--accent);font-weight:600;display:grid;place-items:center}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:8px}
+
+/* CTA */
+.cta{background:var(--accent);color:#fff;border-radius:24px;padding:28px;display:grid;gap:12px}
+.cta h2{font-size:24px;line-height:30px;font-weight:600}
+.cta p{color:rgba(255,255,255,0.85)}
+.btn{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--accent);font-weight:600;padding:12px 16px;border-radius:8px;text-decoration:none}
+.btn:hover{background:var(--accent-soft)}
+.cta small{color:rgba(255,255,255,0.7);font-size:13px;line-height:18px}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding-top:24px;font-size:13px;line-height:19px;color:var(--muted);display:grid;gap:10px}
+footer address{font-style:normal}
+
+@media (max-width:680px){.factors,.badges{grid-template-columns:1fr}.title h1{font-size:32px;line-height:36px}.card{padding:20px}}
+@media print{body{background:#fff}.card,.factor{box-shadow:none;break-inside:avoid}.cta{background:#fff;color:var(--ink);border:1px solid var(--line)}.cta p,.cta small{color:var(--muted)}.btn{border:1px solid var(--accent)}.wrap{padding-block:0}}
+/* Worksheet additions */
+.conf{background:#141414;color:#fff;border-radius:12px;padding:14px 18px;font-size:14px;line-height:20px}
+.conf strong{color:#fff}
+.conf .tag{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:9999px;margin-right:8px}
+.sect{display:grid;gap:14px}
+.sect h3{font-size:16px;line-height:24px;font-weight:600;margin-top:4px}
+.sect p,.sect li{font-size:15px;line-height:23px}
+.qa{display:grid;gap:4px}
+.qa .q{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tbl{overflow-x:auto}
+.ev{border-left:3px solid var(--orange);padding-left:14px}
+.gap{color:var(--muted);font-style:italic}
+@media print{.conf{background:#fff;color:var(--ink);border:2px solid var(--ink)}.conf strong{color:var(--ink)}}
+.badges:has(> :only-child){grid-template-columns:1fr}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="top">
+    <a class="brand" href="https://tchakerianlaw.com/">
+      <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="5 15 90 66"><path d="M10 20 H90" stroke="#141414" stroke-width="9" stroke-linecap="square"/><path d="M40 20 V76 H73" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#E0662A" stroke-width="5.5" stroke-linecap="round"><line x1="56" y1="46" x2="78" y2="46"/><line x1="61.5" y1="36.5" x2="72.5" y2="55.5"/><line x1="61.5" y1="55.5" x2="72.5" y2="36.5"/></g></svg>
+      Tchakerian Law
+    </a>
+    <span class="eyebrow">Invention Screener · {{DATE}}</span>
+  </div>
+
+  <p class="conf"><span class="tag">Private &amp; confidential</span><strong>Inventor worksheet. Keep this private.</strong> It records technical details of an unfiled invention. Don't post it, forward it, or send it to investors or partners without an NDA. Bring it to a patent attorney after the attorney has cleared conflicts and agreed to receive it.</p>
+
+  <div class="title">
+    <span class="eyebrow">Private inventor worksheet</span>
+    <h1>{{INVENTION_TITLE}}</h1>
+    <p class="muted">{{PREPARED_FOR_LINE}}</p>  <!-- e.g., "Prepared by Acme Robotics (Jane Doe, CTO) for its own use". If answers were second-hand, add: "Technical answers given by the CEO; to confirm with the technical lead." -->
+  </div>
+
+  <p class="notice"><strong>What this is.</strong> A self-guided record produced by an AI tool in the user's own account, from the user's own answers. It is general information, not legal advice or a patentability opinion. No prior-art search was done, and no attorney has reviewed it. Ratings and timing notes are screening signals, not conclusions. Using the tool does not create an attorney-client relationship with Tchakerian Law.</p>
+
+  <section class="card summary" aria-labelledby="s-snap">
+    <h2 id="s-snap">Snapshot</h2>
+    <div class="badges">
+      <div class="badge readiness"><span class="label">Readiness</span><span class="value">{{READINESS_LEVEL}}</span></div>
+      <div class="badge {{TIMING_CLASS}}"><span class="label">Timing</span><span class="value">{{TIMING_STATUS}}</span></div>
+    </div>
+    <p>{{READINESS_EXPLANATION}}</p>
+    <p class="next"><strong>Most important next step:</strong> {{TOP_NEXT_STEP}}</p>
+  </section>
+
+  <section class="timing {{TIMING_CLASS}}" aria-labelledby="s-timing">
+    <span class="eyebrow" style="color:inherit">Timing, events &amp; filings</span>
+    <h2 id="s-timing" style="font-size:20px;line-height:28px">{{TIMING_STATUS}}</h2>
+    <p>{{TIMING_DETAIL}}</p>  <!-- Plain-language note on which events MAY matter and why. Use "may", "generally", "confirm with an attorney". Never state a deadline as fact. -->
+    <!-- OPTIONAL: secondary timing flags; delete if none -->
+    <ul class="plain" style="color:var(--ink);font-size:15px">
+      <!-- REPEAT: one line per secondary flag, e.g. "Also: pitch decks shared without an NDA in the past 2 months may matter." -->
+      <li>{{TIMING_FLAG}}</li>
+      <!-- /REPEAT -->
+    </ul>
+    <!-- /OPTIONAL -->
+  </section>
+
+  <!-- OPTIONAL: delete this section if no events or filings were reported -->
+  <section class="card sect" aria-labelledby="s-events">
+    <h2 id="s-events">Events and filings to confirm</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Event</th><th>Date</th><th>Audience</th><th>Confidentiality</th><th>What was shown, offered or filed</th><th>Version then</th></tr></thead>
+      <tbody>
+        <!-- REPEAT: one row per event or filing. Use "Unknown" for missing facts. -->
+        <tr><td>{{EVENT}}</td><td>{{EVENT_DATE}}</td><td>{{EVENT_AUDIENCE}}</td><td>{{EVENT_CONFIDENTIALITY}}</td><td>{{EVENT_WHAT}}</td><td>{{EVENT_VERSION}}</td></tr>
+        <!-- /REPEAT -->
+      </tbody>
+    </table></div>
+  </section>
+  <!-- /OPTIONAL -->
+
+  <!-- OPTIONAL: delete if no earlier patent filing was reported -->
+  <section class="card sect" aria-labelledby="s-filing">
+    <h2 id="s-filing">Earlier patent filing</h2>
+    <div class="qa"><span class="q">Type, date and who prepared it</span><p>{{FILING_BASICS}}</p></div>
+    <div class="qa"><span class="q">What it described (drawings? claims?)</span><p>{{FILING_SCOPE}}</p></div>
+    <div class="qa"><span class="q">Added or changed since filing</span><p>{{FILING_CHANGES}}</p></div>
+    <p class="muted" style="font-size:14px">Bring a copy of the filed application and the filing receipt to your attorney. An earlier filing generally helps only for what it actually described.</p>
+  </section>
+  <!-- /OPTIONAL -->
+
+  <section class="card" aria-labelledby="s-start">
+    <h2 id="s-start">Start here: the 3 details that matter most</h2>
+    <ol class="start">
+      <!-- REPEAT: exactly 3 items -->
+      <li><div><strong>{{GAP_TITLE}}</strong><br><span class="muted">{{GAP_WHY}}</span></div></li>
+      <!-- /REPEAT -->
+    </ol>
+  </section>
+
+  <!-- In the sections below, write in the founder's own words. Where an answer wasn't given, write: <span class="gap">Not yet described — see gaps.</span> -->
+  <section class="card sect" aria-labelledby="s-inv">
+    <h2 id="s-inv">1. The invention</h2>
+    <div class="qa"><span class="q">In one or two sentences</span><p>{{ONE_LINER}}</p></div>
+    <div class="qa"><span class="q">Problem it solves</span><p>{{PROBLEM}}</p></div>
+    <div class="qa"><span class="q">Current stage</span><p>{{STAGE}}</p></div>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-how">
+    <h2 id="s-how">2. How it works</h2>
+    <div class="qa"><span class="q">Step by step</span>
+      <ol style="margin:0;padding-left:20px">
+        <!-- REPEAT -->
+        <li>{{STEP}}</li>
+        <!-- /REPEAT -->
+      </ol>
+    </div>
+    <div class="qa"><span class="q">Main components and how they connect</span><p>{{COMPONENTS}}</p></div>
+    <div class="qa"><span class="q">The clever step</span><p>{{KEY_STEP}}</p></div>
+    <div class="qa"><span class="q">Worked example</span><p>{{WORKED_EXAMPLE}}</p></div>
+    <div class="qa"><span class="q">Variations and alternatives</span><p>{{VARIATIONS}}</p></div>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-diff">
+    <h2 id="s-diff">3. Difference from known alternatives</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Closest known approach</th><th>Specific difference</th></tr></thead>
+      <tbody>
+        <!-- REPEAT -->
+        <tr><td>{{ALTERNATIVE}}</td><td>{{DIFFERENCE}}</td></tr>
+        <!-- /REPEAT -->
+      </tbody>
+    </table></div>
+    <div class="qa"><span class="q">What an expert would have expected from the closest approach</span><p>{{EXPECTED}}</p></div>
+    <div class="qa"><span class="q">What actually happened (with numbers if available)</span><p>{{ACTUAL}}</p></div>
+    <div class="qa"><span class="q">What was tried first and why it failed</span><p>{{FAILED_ATTEMPTS}}</p></div>
+    <p class="muted" style="font-size:14px">A prior-art search could turn up closer prior art than the alternatives listed here.</p>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-people">
+    <h2 id="s-people">4. People, ownership and inventorship</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Person</th><th>Role</th><th>Contribution to the core idea</th><th>IP agreement signed?</th></tr></thead>
+      <tbody>
+        <!-- REPEAT -->
+        <tr><td>{{PERSON}}</td><td>{{ROLE}}</td><td>{{CONTRIBUTION}}</td><td>{{AGREEMENT}}</td></tr>
+        <!-- /REPEAT -->
+      </tbody>
+    </table></div>
+    <div class="qa"><span class="q">Outside obligations (prior employer, university, grants, pre-incorporation work)</span><p>{{OUTSIDE_OBLIGATIONS}}</p></div>
+    <!-- OPTIONAL: delete if no AI tools were used in conceiving the invention -->
+    <div class="qa"><span class="q">AI tool use: what people conceived vs. what the tool supplied</span><p>{{AI_USE}}</p></div>
+    <!-- /OPTIONAL -->
+  </section>
+
+  <section class="card sect" aria-labelledby="s-value">
+    <h2 id="s-value">5. Business value</h2>
+    <p>{{VALUE_NOTES}}</p>  <!-- Impact if copied, detectability, durability, trade-secret alternative, investor interest — in the founder's words. -->
+  </section>
+
+  <section aria-labelledby="s-factors">
+    <h2 id="s-factors" style="font-size:24px;line-height:30px;font-weight:600;margin-bottom:16px">How it screens, factor by factor</h2>
+    <div class="factors">
+      <!-- REPEAT: eight cards, in this order: Patent eligibility · Difference from known alternatives · Non-obviousness signals · Technical detail · Ownership · Inventorship · Business value · Timing and filings -->
+      <article class="factor">
+        <header><h3>{{FACTOR_NAME}}</h3><span class="pill {{RATING_CLASS}}">{{RATING_LABEL}}</span></header>
+        <p>{{FACTOR_REASON}}</p>
+        <span class="gaps-label">Details to work out</span>
+        <ul>
+          <li>{{FACTOR_GAP}}</li>
+        </ul>
+      </article>
+      <!-- /REPEAT -->
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s-questions">
+    <h2 id="s-questions">Questions to bring to a patent attorney</h2>
+    <ul class="plain">
+      <!-- REPEAT: 3–6 items -->
+      <li>{{QUESTION}}</li>
+      <!-- /REPEAT -->
+    </ul>
+  </section>
+
+  <!-- OPTIONAL: delete if there were no other candidates -->
+  <section class="card" aria-labelledby="s-other">
+    <h2 id="s-other">Other candidates worth screening</h2>
+    <ul class="plain">
+      <!-- REPEAT -->
+      <li><strong>{{CANDIDATE_NAME}}</strong>: {{CANDIDATE_WHY}}</li>
+      <!-- /REPEAT -->
+    </ul>
+  </section>
+  <!-- /OPTIONAL -->
+
+  <section class="cta" aria-labelledby="s-cta">
+    <h2 id="s-cta">Want a patent attorney to review it?</h2>
+    <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. Keep this worksheet private until you've spoken and conflicts have been cleared. Please don't email it ahead of time.</p>
+    <a class="btn" href="mailto:shant@tchakerianlaw.com?subject={{MAILTO_SUBJECT}}">Book a call: shant@tchakerianlaw.com</a>  <!-- MAILTO_SUBJECT: URL-encoded generic category only, e.g. Invention%20screen%3A%20file%20sync -->
+    <small>Contacting Tchakerian Law does not create an attorney-client relationship. Any engagement requires a signed engagement letter.</small>
+  </section>
+
+  <footer>
+    <p><strong style="color:var(--ink)">Attorney advertising.</strong> This worksheet was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account. Ratings and timing notes reflect only the information the user entered and were produced by an AI model. They may be incomplete or wrong. No outcome is promised or implied. Patent rights depend on facts, prior art and law this tool does not evaluate. Rules differ outside the United States.</p>
+    <address>Tchakerian Law · Shant Tchakerian, attorney responsible for this content<br>1146 N Central Ave #393, Glendale, CA 91202 · <a href="mailto:shant@tchakerianlaw.com">shant@tchakerianlaw.com</a> · <a href="https://tchakerianlaw.com/">tchakerianlaw.com</a></address>
+    <p>Invention Screener v1.2 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
+  </footer>
+
+</main>
+</body>
+</html>

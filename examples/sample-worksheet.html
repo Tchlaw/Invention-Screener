@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Private inventor worksheet: Interrupted-upload recovery for collaborative files (fictional example)</title>
+<style>
+:root{
+  --bg:#faf9f5;--surface:#ffffff;--ink:#111111;--muted:#5a5a55;--line:#e3e1d8;
+  --accent:#173831;--accent-hover:#0f2823;--accent-soft:#e7eeea;--orange:#E0662A;
+  --green:#1f6b45;--green-soft:#e4f1e9;--yellow:#8a5a00;--yellow-soft:#fbf0d6;
+  --red:#a1361b;--red-soft:#fbe6df;--na:#5a5a55;--na-soft:#efeee8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance;letter-spacing:-0.02em}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:4px}
+.wrap{width:min(880px,100% - 48px);margin-inline:auto;padding-block:48px 64px;display:grid;gap:32px}
+.muted{color:var(--muted)}
+.eyebrow{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+
+/* Header */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--ink)}
+.brand svg{height:24px;width:auto}
+.title{display:grid;gap:8px}
+.title h1{font-size:40px;line-height:44px;font-weight:600;background:linear-gradient(90deg,#000,#666);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Notice */
+.notice{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 16px;font-size:14px;line-height:20px;color:var(--muted)}
+
+/* Cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 48px rgba(23,56,49,0.06)}
+.card h2{font-size:24px;line-height:30px;font-weight:600;margin-bottom:16px}
+.summary{display:grid;gap:20px}
+.summary .pitch{font-size:18px;line-height:28px;color:#2c2c2a}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.badge{border-radius:16px;padding:16px;display:grid;gap:4px}
+.badge .label{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;opacity:.8}
+.badge .value{font-size:20px;line-height:28px;font-weight:600}
+.badge.readiness{background:var(--accent);color:#fff}
+.next{border-left:3px solid var(--orange);padding-left:14px}
+
+/* Timing */
+.timing{border-radius:16px;padding:20px;display:grid;gap:8px}
+.t-ok{background:var(--green-soft);color:var(--green)}
+.t-watch{background:var(--yellow-soft);color:var(--yellow)}
+.t-urgent{background:var(--red-soft);color:var(--red)}
+.timing p{color:var(--ink)}
+
+/* Factors */
+.factors{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.factor{border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:10px;align-content:start;background:var(--surface)}
+.factor header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.factor h3{font-size:16px;line-height:24px;font-weight:600}
+.pill{font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:9999px;white-space:nowrap}
+.r-green{background:var(--green-soft);color:var(--green)}
+.r-yellow{background:var(--yellow-soft);color:var(--yellow)}
+.r-red{background:var(--red-soft);color:var(--red)}
+.r-na{background:var(--na-soft);color:var(--na)}
+.factor p{font-size:14px;line-height:20px}
+.factor ul{margin:0;padding-left:18px;font-size:14px;line-height:20px;color:var(--muted)}
+.factor .gaps-label{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em}
+
+/* Lists */
+ol.start{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+ol.start li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+ol.start li::before{content:counter(s);width:32px;height:32px;border-radius:9999px;background:var(--accent-soft);color:var(--accent);font-weight:600;display:grid;place-items:center}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:8px}
+
+/* CTA */
+.cta{background:var(--accent);color:#fff;border-radius:24px;padding:28px;display:grid;gap:12px}
+.cta h2{font-size:24px;line-height:30px;font-weight:600}
+.cta p{color:rgba(255,255,255,0.85)}
+.btn{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--accent);font-weight:600;padding:12px 16px;border-radius:8px;text-decoration:none}
+.btn:hover{background:var(--accent-soft)}
+.cta small{color:rgba(255,255,255,0.7);font-size:13px;line-height:18px}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding-top:24px;font-size:13px;line-height:19px;color:var(--muted);display:grid;gap:10px}
+footer address{font-style:normal}
+
+@media (max-width:680px){.factors,.badges{grid-template-columns:1fr}.title h1{font-size:32px;line-height:36px}.card{padding:20px}}
+@media print{body{background:#fff}.card,.factor{box-shadow:none;break-inside:avoid}.cta{background:#fff;color:var(--ink);border:1px solid var(--line)}.cta p,.cta small{color:var(--muted)}.btn{border:1px solid var(--accent)}.wrap{padding-block:0}}
+/* Worksheet additions */
+.conf{background:#141414;color:#fff;border-radius:12px;padding:14px 18px;font-size:14px;line-height:20px}
+.conf strong{color:#fff}
+.conf .tag{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:9999px;margin-right:8px}
+.sect{display:grid;gap:14px}
+.sect h3{font-size:16px;line-height:24px;font-weight:600;margin-top:4px}
+.sect p,.sect li{font-size:15px;line-height:23px}
+.qa{display:grid;gap:4px}
+.qa .q{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tbl{overflow-x:auto}
+.ev{border-left:3px solid var(--orange);padding-left:14px}
+.gap{color:var(--muted);font-style:italic}
+@media print{.conf{background:#fff;color:var(--ink);border:2px solid var(--ink)}.conf strong{color:var(--ink)}}
+.badges:has(> :only-child){grid-template-columns:1fr}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="top">
+    <a class="brand" href="https://tchakerianlaw.com/">
+      <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="5 15 90 66"><path d="M10 20 H90" stroke="#141414" stroke-width="9" stroke-linecap="square"/><path d="M40 20 V76 H73" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#E0662A" stroke-width="5.5" stroke-linecap="round"><line x1="56" y1="46" x2="78" y2="46"/><line x1="61.5" y1="36.5" x2="72.5" y2="55.5"/><line x1="61.5" y1="55.5" x2="72.5" y2="36.5"/></g></svg>
+      Tchakerian Law
+    </a>
+    <span class="eyebrow">Invention Screener · December 5, 2026</span>
+  </div>
+
+  <p class="conf"><span class="tag">Private &amp; confidential</span><strong>Inventor worksheet. Keep this private.</strong> It records technical details of an unfiled invention. Don't post it, forward it, or send it to investors or partners without an NDA. Bring it to a patent attorney after the attorney has cleared conflicts and agreed to receive it.</p>
+
+  <div class="title">
+    <span class="eyebrow">Private inventor worksheet</span>
+    <h1>Interrupted-upload recovery for collaborative files (fictional example)</h1>
+    <p class="muted">Prepared by Driftwood (fictional company; answers from the CTO) for its own use</p>
+  </div>
+
+  <p class="notice"><strong>What this is.</strong> A self-guided record produced by an AI tool in the user's own account, from the user's own answers. It is general information, not legal advice or a patentability opinion. No prior-art search was done, and no attorney has reviewed it. Ratings and timing notes are screening signals, not conclusions. Using the tool does not create an attorney-client relationship with Tchakerian Law.</p>
+
+  <section class="card summary" aria-labelledby="s-snap">
+    <h2 id="s-snap">Snapshot</h2>
+    <div class="badges">
+      <div class="badge readiness"><span class="label">Readiness</span><span class="value">Strong candidate to explore</span></div>
+      <div class="badge t-urgent"><span class="label">Timing</span><span class="value">Possible deadline soon: talk to an attorney now</span></div>
+    </div>
+    <p>It's a technical improvement with a clear mechanism, a worked example and real business value. The open items are a sharper competitor comparison and measured results.</p>
+    <p class="next"><strong>Most important next step:</strong> Talk to a patent attorney this month about the February 2026 provisional and the planned launch.</p>
+  </section>
+
+  <section class="timing t-urgent" aria-labelledby="s-timing">
+    <span class="eyebrow" style="color:inherit">Timing, events &amp; filings</span>
+    <h2 id="s-timing" style="font-size:20px;line-height:28px">Possible deadline soon: talk to an attorney now</h2>
+    <p>You mentioned a provisional application you filed yourselves around February 2026. A follow-on application claiming its date would generally need to be filed within 12 months, so around February 2027, and it would cover only what that provisional described. The engine has changed since then. Confirm all of this with an attorney.</p>
+    
+    <ul class="plain" style="color:var(--ink);font-size:15px">
+      <li>Also: the paid design-partner beta (around April 2026, under NDA) may matter. Confirm with an attorney.</li><li>Also: the public launch planned for around February 2027. Talk to an attorney before it.</li>
+    </ul>
+    
+  </section>
+
+  
+  <section class="card sect" aria-labelledby="s-events">
+    <h2 id="s-events">Events and filings to confirm</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Event</th><th>Date</th><th>Audience</th><th>Confidentiality</th><th>What was shown, offered or filed</th><th>Version then</th></tr></thead>
+      <tbody>
+        <tr><td>Provisional patent application</td><td>~Feb 2026</td><td>USPTO (not public)</td><td>N/A</td><td>Early version of the resume-and-merge approach</td><td>v1 (before conflict-merge rewrite)</td></tr><tr><td>Design-partner beta (paid)</td><td>~Apr 2026</td><td>3 customer teams</td><td>NDA signed</td><td>Working sync engine; annual pricing offered</td><td>v2</td></tr><tr><td>Product launch</td><td>Planned ~Feb 2027</td><td>Public</td><td>None</td><td>Public launch, docs and blog post</td><td>v3 (current)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  
+
+  
+  <section class="card sect" aria-labelledby="s-filing">
+    <h2 id="s-filing">Earlier patent filing</h2>
+    <div class="qa"><span class="q">Type, date and who prepared it</span><p>Provisional, filed around February 2026 by the founders without an attorney.</p></div>
+    <div class="qa"><span class="q">What it described (drawings? claims?)</span><p>A 6-page description of the resume-and-merge idea with two diagrams; no claims.</p></div>
+    <div class="qa"><span class="q">Added or changed since filing</span><p>The conflict-merge rewrite (summer 2026) and the log-comparison step on reconnect.</p></div>
+    <p class="muted" style="font-size:14px">Bring a copy of the filed application and the filing receipt to your attorney. An earlier filing generally helps only for what it actually described.</p>
+  </section>
+  
+
+  <section class="card" aria-labelledby="s-start">
+    <h2 id="s-start">Start here: the 3 details that matter most</h2>
+    <ol class="start">
+      <li><div><strong>Find the February 2026 provisional and note what it covered</strong><br><span class="muted">A follow-on application claiming its date would generally be due about 12 months after it was filed, and it covers only what the provisional described.</span></div></li><li><div><strong>List what changed in the sync engine since that filing</strong><br><span class="muted">Later improvements may not get the provisional's date, so they may need their own filing.</span></div></li><li><div><strong>Measure the before/after failure rate</strong><br><span class="muted">Numbers turn the non-obviousness story from anecdote into evidence.</span></div></li>
+    </ol>
+  </section>
+
+
+  <section class="card sect" aria-labelledby="s-inv">
+    <h2 id="s-inv">1. The invention</h2>
+    <div class="qa"><span class="q">In one or two sentences</span><p>When an upload of a shared file is interrupted, our sync engine recovers without re-sending the whole file and without losing edits other people made in the meantime.</p></div>
+    <div class="qa"><span class="q">Problem it solves</span><p>Teams on flaky connections lost work or saw conflicting copies after interrupted uploads; full re-syncs were slow and expensive.</p></div>
+    <div class="qa"><span class="q">Current stage</span><p>In production with design partners; public launch planned.</p></div>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-how">
+    <h2 id="s-how">2. How it works</h2>
+    <div class="qa"><span class="q">Step by step</span>
+      <ol style="margin:0;padding-left:20px">
+        <li>Client splits each file change into small, numbered pieces and keeps a local log of which pieces the server has confirmed.</li><li>If the connection drops, the client and server compare logs on reconnect instead of comparing whole files.</li><li>Only missing pieces are re-sent; pieces edited by someone else in the meantime are merged using the edit history, not overwritten.</li><li>The server confirms the merged result back to every device.</li>
+      </ol>
+    </div>
+    <div class="qa"><span class="q">Main components and how they connect</span><p>Client-side change log, server-side confirmation log, and a merge service that uses per-piece edit history.</p></div>
+    <div class="qa"><span class="q">The clever step</span><p>Comparing logs instead of files on reconnect, then merging using edit history.</p></div>
+    <div class="qa"><span class="q">Worked example</span><p>A 40 MB design file is 60% uploaded when Wi-Fi drops; a teammate edits page 3 meanwhile. On reconnect, only the missing 16 MB is sent, and page 3's edits are merged rather than overwritten.</p></div>
+    <div class="qa"><span class="q">Variations and alternatives</span><p>Works with fixed- or variable-size pieces; the logs can live on the device or in a nearby edge server.</p></div>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-diff">
+    <h2 id="s-diff">3. Difference from known alternatives</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Closest known approach</th><th>Specific difference</th></tr></thead>
+      <tbody>
+        <tr><td>Standard chunked-upload resume (common cloud SDKs)</td><td>Resumes the transfer but treats the file as unchanged; we merge concurrent edits during the resume.</td></tr><tr><td>Full re-sync after failure</td><td>We re-send only missing pieces; re-sync re-sends the whole file.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="qa"><span class="q">What an expert would have expected from the closest approach</span><p>An experienced engineer would expect standard resume-from-offset to work, possibly with a final checksum.</p></div>
+    <div class="qa"><span class="q">What actually happened (with numbers if available)</span><p>Standard resume silently overwrote concurrent edits in about 1 in 20 interrupted uploads in our tests; our approach hasn't lost an edit yet. Formal measurement still to do.</p></div>
+    <div class="qa"><span class="q">What was tried first and why it failed</span><p>Resume-from-offset (overwrote edits) and full re-sync (too slow on large files).</p></div>
+    <p class="muted" style="font-size:14px">A prior-art search could turn up closer prior art than the alternatives listed here.</p>
+  </section>
+
+  <section class="card sect" aria-labelledby="s-people">
+    <h2 id="s-people">4. People, ownership and inventorship</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Person</th><th>Role</th><th>Contribution to the core idea</th><th>IP agreement signed?</th></tr></thead>
+      <tbody>
+        <tr><td>Founder A (CTO)</td><td>Co-founder</td><td>Idea of comparing logs instead of files on reconnect</td><td>Yes</td></tr><tr><td>Founder B</td><td>Co-founder</td><td>Merge-by-edit-history approach</td><td>Yes</td></tr><tr><td>Contractor</td><td>Engineer (2025)</td><td>Built the first client prototype</td><td>Unsure</td></tr>
+      </tbody>
+    </table></div>
+    <div class="qa"><span class="q">Outside obligations (prior employer, university, grants, pre-incorporation work)</span><p>None known. Both founders were full-time at the company when they conceived it.</p></div>
+    
+    <div class="qa"><span class="q">AI tool use: what people conceived vs. what the tool supplied</span><p>An AI coding assistant wrote some boilerplate and tests. The founders designed the log-comparison and merge approach themselves.</p></div>
+    
+  </section>
+
+  <section class="card sect" aria-labelledby="s-value">
+    <h2 id="s-value">5. Business value</h2>
+    <p>Core differentiator; customers chose us for it. Recovery behavior is visible in competitors' products and docs, so copying would likely be detectable. Expect it to matter for several years.</p>
+  </section>
+
+  <section aria-labelledby="s-factors">
+    <h2 id="s-factors" style="font-size:24px;line-height:30px;font-weight:600;margin-bottom:16px">How it screens, factor by factor</h2>
+    <div class="factors">
+      <article class="factor"><header><h3>Patent eligibility</h3><span class="pill r-green">Green</span></header><p>The advantage you describe is technical: recovering interrupted uploads with less re-transfer and no conflicts. That's an improvement in how the system itself handles data, not a business rule.</p><span class="gaps-label">Details to work out</span><ul><li>Bandwidth and time saved per interrupted upload, in numbers</li></ul></article>
+<article class="factor"><header><h3>Difference from known alternatives</h3><span class="pill r-yellow">Yellow</span></header><p>You named two standard approaches and a clear difference from one of them. The comparison with the second is still general.</p><span class="gaps-label">Details to work out</span><ul><li>How your approach differs from chunked-upload resume in common cloud SDKs, specifically</li></ul></article>
+<article class="factor"><header><h3>Non-obviousness signals</h3><span class="pill r-yellow">Yellow</span></header><p>There's a promising expected-vs-actual gap: the team expected the usual resume approach to work and it corrupted merged edits. You haven't measured the result yet.</p><span class="gaps-label">Details to work out</span><ul><li>Before/after failure rates on the same test set</li><li>Why an experienced engineer wouldn't have reached for this approach</li></ul></article>
+<article class="factor"><header><h3>Technical detail</h3><span class="pill r-green">Green</span></header><p>Clear steps, a worked example and two variations. Enough for an attorney to start from.</p><span class="gaps-label">Details to work out</span><ul><li>Edge case: what happens when two devices resume at once</li></ul></article>
+<article class="factor"><header><h3>Ownership</h3><span class="pill r-yellow">Yellow</span></header><p>One contractor helped build the first version, and you weren't sure their agreement includes an IP assignment.</p><span class="gaps-label">Details to work out</span><ul><li>Copy of the contractor agreement and its IP clause</li></ul></article>
+<article class="factor"><header><h3>Inventorship</h3><span class="pill r-green">Green</span></header><p>Two founders conceived the approach. An AI coding assistant helped write code but didn't supply the core design.</p><span class="gaps-label">Details to work out</span><ul><li>Short note of which founder contributed which part</li></ul></article>
+<article class="factor"><header><h3>Business value</h3><span class="pill r-green">Green</span></header><p>Core to the product, hard to replicate, and likely detectable from a competitor's documented behavior.</p><span class="gaps-label">Details to work out</span><ul><li>Whether any competitor publicly claims similar recovery behavior</li></ul></article>
+<article class="factor"><header><h3>Timing and filings</h3><span class="pill r-red">Red</span></header><p>An earlier provisional from about 10 months ago and a design-partner beta may affect filing deadlines. These need an attorney's review now.</p><span class="gaps-label">Details to work out</span><ul><li>Exact provisional filing date and what it described</li><li>What changed in the engine after that filing</li></ul></article>
+
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s-questions">
+    <h2 id="s-questions">Questions to bring to a patent attorney</h2>
+    <ul class="plain">
+      <li>Is our follow-on filing deadline tied to the February 2026 provisional, and does that provisional cover the current engine?</li><li>Did the paid design-partner beta affect any deadline, given it was under NDA?</li><li>Should we file before the planned launch, and what should a new filing cover?</li><li>Is the contractor's agreement enough to give the company ownership?</li><li>Patent or trade secret for the merge logic?</li>
+    </ul>
+  </section>
+
+  
+  <section class="card" aria-labelledby="s-other">
+    <h2 id="s-other">Other candidates worth screening</h2>
+    <ul class="plain">
+      <li><strong>Offline permissions cache</strong>: you said standard auth libraries failed when users went offline mid-session, so the team built its own.</li><li><strong>Internal load-test harness</strong>: built because no off-the-shelf tool could simulate thousands of flaky connections. Possibly better kept as a trade secret.</li>
+    </ul>
+  </section>
+  
+
+  <section class="cta" aria-labelledby="s-cta">
+    <h2 id="s-cta">Want a patent attorney to review it?</h2>
+    <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. Keep this worksheet private until you've spoken and conflicts have been cleared. Please don't email it ahead of time.</p>
+    <a class="btn" href="mailto:shant@tchakerianlaw.com?subject=Invention%20screen%3A%20file%20sync">Book a call: shant@tchakerianlaw.com</a>
+    <small>Contacting Tchakerian Law does not create an attorney-client relationship. Any engagement requires a signed engagement letter.</small>
+  </section>
+
+  <footer>
+    <p><strong style="color:var(--ink)">Attorney advertising.</strong> This worksheet was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account. Ratings and timing notes reflect only the information the user entered and were produced by an AI model. They may be incomplete or wrong. No outcome is promised or implied. Patent rights depend on facts, prior art and law this tool does not evaluate. Rules differ outside the United States.</p>
+    <address>Tchakerian Law · Shant Tchakerian, attorney responsible for this content<br>1146 N Central Ave #393, Glendale, CA 91202 · <a href="mailto:shant@tchakerianlaw.com">shant@tchakerianlaw.com</a> · <a href="https://tchakerianlaw.com/">tchakerianlaw.com</a></address>
+    <p>Invention Screener v1.2 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
+  </footer>
+
+</main>
+</body>
+</html>
