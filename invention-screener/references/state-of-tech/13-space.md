@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Launch vehicles and reuse, satellites and constellations, in-space servicing and refuelling, in-space manufacturing and return capsules, lunar systems and resource extraction, and debris and traffic management. Not ground real estate, Earth-observation analytics with no space-segment novelty, or generic software "on a satellite."
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Applying a known constellation architecture to a new frequency band or orbit.
 - Adding AI to satellite scheduling with no specific model or control law.
 - "Use a launch vehicle to launch X."

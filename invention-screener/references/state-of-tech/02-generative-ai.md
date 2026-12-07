@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Systems that generate text, images, audio, music, voice, code or 3D assets, and the control, editing and verification around them. Video is its own area.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Generating a type of content with an AI model.
 - Fine-tuning a generator on domain data.
 - Adding a human review step.

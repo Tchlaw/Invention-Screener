@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Retrieval and answer delivery over a body of content: keyword, vector and hybrid retrieval, fusion and reranking, retrieval-augmented generation (chunking, query rewriting, citations), agent-style iterative retrieval, and enterprise and answer-engine search.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Using retrieval-augmented generation for a domain.
 - Using hybrid (keyword + vector) search.
 - Using a vector database.

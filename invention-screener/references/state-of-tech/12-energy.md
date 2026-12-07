@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Batteries (cells, packs, management systems, recycling), solar, advanced fission and fusion, electrolysers, fuel cells and hydrogen carriers, thermal storage, and grid integration (long-duration storage, inverters, demand response). Not generic "clean energy," AI-optimised energy with no control law, or a business model for selling electricity.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Scaling a known cell, stack or reactor ("larger," "more modules").
 - Substituting a known material with no stated technical effect.
 - "Using AI to optimise charging, dispatch or plasma control" with no specific input, control law, sensor or actuator.

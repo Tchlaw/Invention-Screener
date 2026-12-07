@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Materials whose performance comes from controlled composition, microstructure, architecture or interfaces: structural composites, high-performance and recyclable polymers, specialty alloys, 2D and nano materials, metamaterials and metasurfaces, solid electrolytes and other functional materials, and manufacturing processes inseparable from the material. Not AI discovery alone (only a made and measured material counts) or commodity materials.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Adding a small amount of a nano-additive to a known polymer or coating and claiming generic "improved strength or conductivity."
 - Using a known alloy in a known additive-manufacturing process with no defect or fatigue solution.
 - Claiming a known composite layup for a new vehicle with no structural or processing change.

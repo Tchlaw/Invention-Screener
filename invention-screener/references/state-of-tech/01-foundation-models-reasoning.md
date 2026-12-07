@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Large pre-trained language and multimodal models and how they are trained, adapted and run: pre-training, fine-tuning, reinforcement learning from feedback or verifiable rewards, inference-time reasoning, long context, memory, alignment and evaluation. Not a downstream application (see the relevant area), and not chips or data-centre hardware.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Applying a language model to a new domain or industry.
 - Prompting a model to reason step by step, or using retrieval-augmented generation for a domain.
 - Fine-tuning a model on domain data.

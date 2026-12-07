@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - AI and machine learning used to design, verify, manufacture, test and package semiconductors: design automation (RTL, synthesis, place-and-route, timing, analog, verification), fab operations (lithography, process control, defect inspection, yield), materials and process discovery, and package design. AI chips themselves are a different area.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Applying a language model or reinforcement learning to chip design generally.
 - Using AI to optimise power, performance and area, or to predict yield.
 - Using a neural network for defect detection.

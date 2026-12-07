@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Systems that perform the driving task within a defined operating domain: robotaxis, autonomous trucks, driver-assistance and conditional automation, low-speed shuttles and delivery pods, and delivery or inspection drones, plus the stack itself (sensing, localisation, perception, prediction, planning, control, simulation and validation, remote assistance, fleet operations). Not routing or dispatch with "autonomous" added.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Adding a camera, lidar or radar to a known stack.
 - Using a neural network or large model for perception, prediction or planning with no specific architecture, loss or data improvement.
 - Map-plus-GPS localisation as such.

@@ -6,13 +6,13 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - The software around a language model that lets it act: planning loops, tool use and connectors, memory and state, multi-agent coordination, evaluation and tracing, guardrails and permissions, cost control and deployment. Not the model itself, and not a fixed script or prompt template.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - An agent that plans, uses tools and remembers.
 - A generic reason-and-act loop, or a supervisor plus worker agents.
 - Connecting an agent to a system through a standard tool protocol.
 - Using a language model to automate a known workflow.
 - A dashboard of agent traces.
-- Test: if a skilled engineer could build it in a week from standard agent frameworks, a tool protocol and a vector store, it is likely obvious.
+- Test: if a skilled engineer could build it in a week from standard agent frameworks, a tool protocol and a vector store, it is a common approach; standing out needs a specific mechanism and a measured result.
 
 ## Where real advances tend to be
 - A specific mechanism for persistent, verifiable agent memory (data structure, indexing, conflict resolution, provenance) with a measured gain.

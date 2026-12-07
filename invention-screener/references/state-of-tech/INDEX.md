@@ -10,10 +10,10 @@
    - **Round 3 questions:** pick the 2–3 most relevant questions from the area's "Questions to ask," rewritten in plain language. Ask them within Rounds 3–4. Don't add a new round.
    - **Ratings:** the area file informs the framework's tests but never overrides them.
      - **Factor 1 (eligibility):** use "What counts" and the red flags about business-only or generic-computer claims.
-     - **Factor 2 (difference):** this still rates the founder's comparison. If the founder's stated difference is only a pattern in the area's "usually obvious or crowded" list, it can't be Green.
-     - **Factor 3 (non-obviousness):** matching "usually obvious" pushes toward Yellow or Red. Matching "where real advances tend to be" counts as one positive signal. Green still needs the framework's measured expected-vs-actual gap plus another strong signal.
+     - **Factor 2 (difference):** this still rates the founder's comparison. If the founder's stated difference is only a pattern in the area's "common or crowded approaches" list, it can't be Green.
+     - **Factor 3 (non-obviousness):** matching "common or crowded approaches" pushes toward Yellow or Red. Matching "where real advances tend to be" counts as one positive signal. Green still needs the framework's measured expected-vs-actual gap plus another strong signal.
    - **Gaps:** use the area's red flags and questions to write specific "details to work out."
-   - **Wording:** never say "this reference says it's obvious." Explain the reason in your own plain words, for example: "combining standard search tools that each do their usual job is hard to patent."
+   - **Wording:** never say "this reference says it's obvious," and never present these files as the firm's view of what is obvious or unpatentable. Explain the reason in your own plain words, for example: "combining standard search tools that each do their usual job is hard to patent."
 4. **Guardrails:**
    - **Not a prior-art search.** These files describe general patterns in a field. A match doesn't prove something exists, and the absence of a match doesn't prove it's new.
    - **Never introduce specific prior art.** Don't name specific products, companies, patents, papers or publications as things the invention may overlap with, whether from these files or from your own knowledge. Ask the founder what *they* know of instead. If they name alternatives themselves, record them in their words. (Reason: the screen shouldn't hand the founder prior art they didn't already know about. Any search is a separate step for their patent attorney.)
@@ -47,6 +47,6 @@ Examples: a multimodal video-search pipeline → `04` (plus `03` only if it gene
 - **A lab demo isn't a product.** A paper, benchmark or demo video is early evidence. Ask for trial counts, success over real use, and failure modes.
 - **A benchmark isn't deployment.** Scores depend on the test setup and saturate. Ask for real-world results with stated failure modes.
 - **Model, scaffold and system are different layers.** Many AI, robotics and search inventions bundle the model, the orchestration around it, and the deployment. Find which layer the new idea actually sits in.
-- **Breadth is a warning sign.** An idea that covers every modality, problem or hardware with no specific mechanism tends to be abstract or under-described. The strongest inventions are narrow, tied to specific hardware or data, and measured against a named baseline.
+- **Breadth is a warning sign.** An idea that covers every modality, problem or hardware with no specific mechanism tends to be vague or under-described. The strongest inventions are narrow, tied to specific hardware or data, and measured against a named baseline.
 - **Safety and verification matter in high-stakes fields.** Look for something checkable (a passing test, a proof, a safety case, a regulatory milestone), not a claim of accuracy.
 - **Money isn't technology.** Funding, partnerships, roadmap dates and market forecasts aren't technical evidence.

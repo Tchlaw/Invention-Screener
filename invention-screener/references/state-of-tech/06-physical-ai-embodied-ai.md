@@ -6,12 +6,12 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - AI that perceives the physical world and produces motor commands: vision-language-action models, world models used for control, robot foundation models, sim-to-real transfer and learned whole-body control. Not text about robots, a classical controller, or a simulation-only policy.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - A vision-language-action model for a particular robot or task.
 - Using a vision-language model to control a robot.
 - A generic slow-planner / fast-controller split.
 - Training a robot policy on human video or in simulation.
-- Test: if the only difference from published general-purpose robot models is a different robot, task or a larger dataset, it is likely not patentable.
+- Test: if the only difference from published general-purpose robot models is a different robot, task or a larger dataset, it is common in the field; standing out needs a specific mechanism and a measured result.
 
 ## Where real advances tend to be
 - A data-efficient transfer method (cross-robot, or human video to robot) with a measured gain on a held-out robot or task.

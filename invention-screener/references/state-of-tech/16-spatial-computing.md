@@ -6,13 +6,13 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Systems that sense a space or the user's body in 3D, keep a persistent metric model of that space, and render or act on content registered to it in real time: VR, mixed and AR headsets and glasses, tracking and mapping, hand, eye and wrist input, 3D capture and reconstruction, and digital twins linked to live data. Not flat 3D visualisation, a 2D app in a headset, or a "metaverse" world with no physical-space link.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Displaying information in AR, or showing a 3D model in VR.
 - Gaze-and-pinch selection or hand-tracking interfaces generally.
 - Generic tracking and mapping, or generic passthrough.
 - A generic digital twin ("a virtual copy of a factory").
 - Generic text-to-3D, or an AI assistant in glasses.
-- Test: if it could be built from standard AR toolkits, a game-engine template and a hosted language model, and the only novelty is the use case, it is likely obvious or abstract.
+- Test: if it could be built from standard AR toolkits, a game-engine template and a hosted language model, and the only novelty is the use case, it is common in the field; standing out needs a specific spatial, sensing or rendering mechanism and a measured result.
 
 ## Where real advances tend to be
 - Specific optical designs (waveguide couplers, light engines, varifocal stacks, holographic combiners) with measured efficiency, field of view and manufacturability.

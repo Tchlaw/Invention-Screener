@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Hardware that runs AI and general computing: GPUs, custom accelerators, numeric formats and sparsity, memory and caching, die-to-die and rack interconnect, networking, packaging and chiplets, photonics, neuromorphic and in-memory computing, edge processors, compilers and kernels, and data-centre power and cooling.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - A faster AI chip described generally.
 - Using high-bandwidth memory or chiplets with an accelerator.
 - Using photonics or in-memory computing for neural networks, generally.

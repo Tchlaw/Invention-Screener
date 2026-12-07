@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Engineered-biology platforms: DNA synthesis and assembly, gene and genome editing, engineered cells, pathways and genetic circuits, automated design-build-test labs, cell-free systems, and AI for biological design. Not a single-drug claim, routine cloning or sequencing, or a purely computational prediction with no specified sequence, construct or assay.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Codon-optimising a known gene for a known host.
 - Swapping a known promoter or regulatory part into a known pathway.
 - Applying a known editing system to a new gene target with only a guide sequence and no unexpected result.
@@ -18,7 +18,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 - An enzyme or pathway variant with measured gains in titre, rate or yield in a stated host and scale, compared with the closest prior strain.
 - A genetic circuit with a measured input-output response, orthogonality and burden data.
 - A delivery or editing system with efficiency, off-target and durability data in a relevant tissue.
-- An AI-designed protein or editor with a specific sequence, measured function and a non-obvious design constraint.
+- An AI-designed protein or editor with a specific sequence, measured function and an unexpected design constraint.
 - A cell-free composition with measured yield, lifetime and cost per gram.
 - A synthesis or assembly method that solves a specific failure mode, with error-rate and length data.
 

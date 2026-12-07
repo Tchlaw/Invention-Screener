@@ -6,12 +6,12 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Physical robots and their parts: arms, hands and grippers, legged and wheeled robots, mobile and warehouse robots, industrial, surgical, agricultural and inspection robots, plus the sensors, actuators, power, safety systems and fleet integration that make them work.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - A robot (humanoid or otherwise) for a known setting such as a warehouse, home or factory.
 - A robot hand with touch sensors, described generically.
 - Using AI to control a robot arm.
 - A generic fleet diagram, or a known arm plus a known AI model.
-- Test: if the only difference from existing commercial arms, mobile robots or humanoids is the use case, it is likely not patentable.
+- Test: if the only difference from existing commercial arms, mobile robots or humanoids is the use case, it is common in the field; standing out needs a specific mechanism and a measured result.
 
 ## Where real advances tend to be
 - A specific hand, actuator, tendon or soft-structure design with measured gains in dexterity, force, durability or cost.

@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Generating and editing moving images from text, images or clips, including synchronised audio, camera and motion control, character consistency across shots, and scene extension.
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Generating video from text or an image.
 - Adding audio to generated video.
 - Using a reference image for character consistency.

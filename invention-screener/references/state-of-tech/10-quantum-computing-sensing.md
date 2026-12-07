@@ -6,7 +6,7 @@ Not prior art, not a prior-art search, not legal advice, not a patentability opi
 ## What counts
 - Gate-model quantum computing, quantum annealing and analog simulation, and quantum sensing (time, magnetic fields, gravity, rotation, single photons). Not classical simulation, "quantum-inspired" classical algorithms, or post-quantum cryptography. Distinguish physical qubits, encoded logical qubits (errors detected, runs may be discarded) and error-corrected logical qubits (errors fixed in operation).
 
-## Usually obvious or crowded
+## Common or crowded approaches
 - Scaling a known error-correcting code to a larger size on known hardware.
 - Applying a known quantum algorithm to a new molecule, portfolio, route or dataset with no new circuit, encoding or hardware adaptation.
 - "Quantum plus AI, finance or drug discovery" with no encoding, training method or benchmark.
