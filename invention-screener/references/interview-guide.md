@@ -100,6 +100,7 @@ Ask:
   (Split these follow-ups over two turns if needed, to stay within 2–4 questions per turn.)
 - Has the invention, or how it works, been shown or described outside the company? Think about launches, public demos, websites, app store listings, blog posts, talks, papers or preprints, open-source code, social media, demo days, and pitch decks or investor meetings.
 - Has it been sold, offered for sale, licensed, piloted, or used by customers or beta testers, even under confidentiality? Has an outside lab, university or partner tested it?
+- If anything was sold or used by customers: when did you **first** send a quote, proposal or price, or sign an agreement? Were there free pilots or betas before that? (The earliest of these matters, not the launch date.)
 - Is anything coming up: a launch, demo day, paper deadline, open-source release, fundraise or sale?
 - Do you or your investors care about protection outside the US?
 

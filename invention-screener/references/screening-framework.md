@@ -152,9 +152,12 @@ For every disclosure, demo, pitch, pilot, sale, offer or filing, record:
 - **What was shown, described, offered or filed**, at a high level.
 - **Which version** of the invention existed then, compared with the current version.
 - For sales or pilots: whether there was a commercial offer (price, terms), and whether the invention was working or fully designed at the time.
+- **For anything sold or used by customers, find the earliest commercial event, not the go-live date.** That means the first quote, proposal or price sent, the first signed agreement or order, and any free or paid pilot or beta before launch. Treat the earliest of these as the possible starting point. If the founder doesn't know, record "earliest offer date unknown" as a priority gap.
 - **For earlier patent filings**, also capture: the type (provisional, nonprovisional, PCT, foreign); whether a patent attorney or agent prepared it, or the founder filed it themselves; roughly what it described, and whether it had drawings and any claims; what has been added or changed since; and whether the founder can bring a copy of the filed text and the filing receipt. A self-filed provisional is worth a specific flag: its value depends heavily on how much it actually described, so an attorney should review the filed text against the current design.
 
 ### Timing status: one primary status plus secondary flags
+
+**Dates near a threshold.** If an approximate date could fall on either side of a threshold (the ~30-day, ~9-month or 12-month lines), use the more urgent status. Then ask for the earliest possible date.
 
 Check every status below against everything the user reported. The **primary status** is the first one in this table that applies, so the table runs from most urgent to least. Every *other* status that also applies becomes a **secondary flag**, listed under the primary in the output (one line each). Never let a less urgent primary status hide a more urgent fact.
 
@@ -191,6 +194,8 @@ First ask: what was filed and when; **what follow-on filings have already been m
 | **Unsure what was filed or its status** | Unknown. | Row 6 "Timing unclear," plus: "Bring the filing receipt and application to an attorney." |
 
 **Improvements made after an earlier filing:** always add a secondary flag: "Improvements added after the earlier filing may not be covered by it. Ask an attorney whether they need their own filing."
+
+**Improvements made after a public disclosure, sale or offer:** add a secondary flag: "Versions improved after [the event] may have a different timeline from what was disclosed or sold. Note which features existed at the time." Record the version in the events table.
 
 **Dates:** give an approximate "generally due around" date **only** where the "Earlier filings" table allows one: an open provisional (12 months from it), a PCT national stage (about 30 months from the earliest priority date), or foreign priority when non-US protection matters (12 months from the earliest filing). Never for a pending US nonprovisional's own age. For disclosures, sales and offers, don't compute a date. Say the US window generally runs about 1 year from the **earliest** such event, and that an earlier event they haven't mentioned could make it sooner.
 

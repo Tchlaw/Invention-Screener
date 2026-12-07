@@ -8,7 +8,10 @@
 2. **No match.** If no area clearly fits (for example consumer products, plumbing, medical devices, fintech, or ordinary SaaS workflows), don't force one. Use the general framework only.
 3. **What the area file is for:**
    - **Round 3 questions:** pick the 2–3 most relevant questions from the area's "Questions to ask," rewritten in plain language. Ask them within Rounds 3–4. Don't add a new round.
-   - **Ratings:** if the described mechanism matches the area's "Obvious / non-novel" list, that pushes Factors 2–3 toward Yellow or Red. If it matches "Plausible novelty" *and* has the evidence asked for there (baseline, measured result, failure mode), that supports Green.
+   - **Ratings:** the area file informs the framework's tests but never overrides them.
+     - **Factor 1 (eligibility):** use "What counts" and the red flags about business-only or generic-computer claims.
+     - **Factor 2 (difference):** this still rates the founder's comparison. If the founder's stated difference is only a pattern in the area's "usually obvious or crowded" list, it can't be Green.
+     - **Factor 3 (non-obviousness):** matching "usually obvious" pushes toward Yellow or Red. Matching "where real advances tend to be" counts as one positive signal. Green still needs the framework's measured expected-vs-actual gap plus another strong signal.
    - **Gaps:** use the area's red flags and questions to write specific "details to work out."
    - **Wording:** never say "this reference says it's obvious." Explain the reason in your own plain words, for example: "combining standard search tools that each do their usual job is hard to patent."
 4. **Guardrails:**
