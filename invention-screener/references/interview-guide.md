@@ -72,6 +72,8 @@ Goal: move from the *result* to the *mechanism*.
 
 ## Round 3: Difference and non-obviousness
 
+If an area file from `references/state-of-tech/` matches, add its 2–3 most relevant questions here, in plain language. Ask what alternatives the founder knows of. Don't suggest specific products, companies, patents or papers yourself.
+
 - What's the **closest existing approach**: the product, open-source tool, paper or common method you'd compare against?
 - What exactly does yours do differently from that closest approach?
 - Starting from that closest approach, **what would an experienced engineer have expected** to happen if they tried to solve this problem? **What actually happened** with your approach? Do you have numbers?

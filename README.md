@@ -48,6 +48,7 @@ Keep the worksheet private. Bring it to a patent attorney **after** the attorney
 
 - The skill runs inside **your own** AI assistant account. It's a set of instructions and templates, not an offline program. Your conversation is processed by your AI provider under its terms. Tchakerian Law never sees what you type.
 - The skill does not search the web for your invention.
+- The skill won't point you to specific patents, papers or competing products. It uses general, technology-area guidance to ask sharper questions, and leaves any prior-art search to your patent attorney.
 - If your invention is sensitive, check whether your account allows your conversations to be used for model training, and switch that off if you can. Never share a public link to the chat.
 
 **Is describing my invention to an AI tool a "public disclosure"?** No court has decided this yet. Prior art has to be available to the public, and a private conversation under a provider's normal terms generally isn't. The clearer risks are publicly shared chat links, and countries with no grace period (much of the world outside the US). If you're about to launch, or the invention is highly sensitive, talk to a patent attorney before putting details into any AI tool.
@@ -77,6 +78,7 @@ invention-screener/
   SKILL.md                            the skill
   references/interview-guide.md       opening choice, discovery path, interview rounds
   references/screening-framework.md   factor ratings, timing rules, wording rules
+  references/state-of-tech/           general guidance for 16 technology areas (AI, robotics, chips, energy, biotech, space and more)
   assets/worksheet-template.html      private inventor worksheet (default output)
   assets/summary-template.html        optional shareable summary
 examples/sample-worksheet.html        worksheet for a fictional invention

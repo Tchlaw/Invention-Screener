@@ -16,6 +16,7 @@ The tool is provided free by **Tchakerian Law** (Shant Tchakerian, patent attorn
 Read before starting:
 - `references/interview-guide.md`: the opening choice, discovery path and interview rounds.
 - `references/screening-framework.md`: the factor ratings, timing rules, the two outputs and the wording rules.
+- `references/state-of-tech/INDEX.md`: read it after Round 2 (not before), then load only the one or two matching area files, or none.
 - `assets/worksheet-template.html`: the private inventor worksheet (the default output).
 - `assets/summary-template.html`: the optional shareable summary.
 
@@ -28,6 +29,8 @@ Read before starting:
 **2. Never state a deadline as fact.** Spot events that *might* start a deadline, capture their facts, and flag them right away. Whether an event actually triggered a deadline, and the exact date, is for an attorney. Use phrasing like "may have started a filing deadline." Give an approximate "would generally be due around" date only where the framework's "Earlier filings" table allows one (for example, an open provisional), never for disclosures or sales. Before flagging an earlier filing, find out what was filed, what's been filed since, and which countries matter.
 
 **3. Don't search the web for the invention.** Don't run web searches, fetch pages or call tools with the invention's details. A quick search is not a prior-art search, and it sends the details to third parties. You may answer general patent-law questions from your own knowledge. If the user asks you to check whether the invention already exists, explain that a prior-art search is a separate professional step, and list it as a next step.
+
+**3a. Never introduce specific prior art.** Don't name specific products, companies, patents, papers or publications that the invention might overlap with, whether from the reference files or from your own knowledge. Ask what the founder already knows of, and record their answers in their own words. The screen shouldn't hand the founder prior art they didn't already know about; any search belongs with their patent attorney. You may describe *kinds* of existing approaches in general terms (for example, "standard keyword-plus-vector search").
 
 **4. Two outputs, two standards.**
 - The **private inventor worksheet** is the default. It captures the technical substance in the founder's own words. It is marked private and confidential, and the user keeps it.
@@ -72,13 +75,15 @@ Follow the interview guide's Rounds 1–6:
 
 Skip anything already answered. Give at most one follow-up per vague answer. Record unknowns as gaps.
 
+**Technology-area reference.** Once you understand how the invention works (after Round 2), read `references/state-of-tech/INDEX.md` and load only the one or two area files that match the *mechanism*, or none if nothing fits. Use them to pick 2–3 sharper questions for Rounds 3–4, to calibrate the difference and non-obviousness ratings, and to write specific gaps. Never quote them as a source, and follow rule 3a.
+
 **Flag deadlines immediately.** If a concrete earlier filing, recent event (within ~12 months) or upcoming event comes up at *any* point, pause and flag it in 1–2 sentences, capture the event facts, then continue. See "Flag deadlines immediately" in the framework.
 
 If the user stops early, mark uncovered areas "Not assessed."
 
 ### Step 4: Assess
 
-Using the framework, rate all eight factors:
+Using the framework (and the matching area file, if any), rate all eight factors:
 1. Patent eligibility
 2. Difference from known alternatives
 3. Non-obviousness signals

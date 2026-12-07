@@ -44,7 +44,7 @@ This rates the *quality of the comparison the user gave*, not whether the invent
 | **Red** | The user describes a well-known approach, or says competitors already do essentially this. |
 | **Not enough information** | No comparison was given. |
 
-Always add: "A prior-art search could turn up closer prior art than the alternatives you named."
+Always add: "A prior-art search could turn up closer prior art than the alternatives you named." The alternatives must come from the founder. Don't supply named products, companies, patents or papers yourself.
 
 ---
 
