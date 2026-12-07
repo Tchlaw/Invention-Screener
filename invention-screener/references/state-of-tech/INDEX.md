@@ -16,7 +16,7 @@
    - **Wording:** never say "this reference says it's obvious," and never present these files as the firm's view of what is obvious or unpatentable. Explain the reason in your own plain words, for example: "combining standard search tools that each do their usual job is hard to patent."
 4. **Guardrails:**
    - **Not a prior-art search.** These files describe general patterns in a field. A match doesn't prove something exists, and the absence of a match doesn't prove it's new.
-   - **Never introduce specific prior art.** Don't name specific products, companies, patents, papers or publications as things the invention may overlap with, whether from these files or from your own knowledge. Ask the founder what *they* know of instead. If they name alternatives themselves, record them in their words. (Reason: the screen shouldn't hand the founder prior art they didn't already know about. Any search is a separate step for their patent attorney.)
+   - **Record known alternatives; don't generate citations.** Record alternatives the inventor identifies. Don't generate unverified citations (specific products, companies, patents, papers or publications) from these files or your own knowledge, and don't send invention details to search services. Invite the inventor to bring known references to counsel.
    - **No legal conclusions.** The wording rules and the no-verdict rule in `screening-framework.md` still apply.
 
 ## Areas and when they match

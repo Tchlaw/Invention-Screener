@@ -8,7 +8,7 @@ Invention Screener is a free, self-guided AI skill for founders and inventors. I
 
 1. **Find candidate inventions** in what your team has built: what was hardest to make work, where standard tools fell short, and what you built that customers never see.
 2. **Screen one invention** on the factors a patent attorney would weigh. It flags possible filing deadlines the moment they come up.
-3. **Give a plain-language patent outlook** (High, Medium or Low, with the reasons why) and seven quick answers anyone can follow, such as "Is it the kind of thing patents cover?" and "Is there a clock running?"
+3. **Tell you, in plain language, whether it's worth discussing with patent counsel** (High, Medium or Low, with the reasons why) and seven quick answers anyone can follow, such as "Is it the kind of thing patents cover?" and "Is there a clock running?"
 4. **Produce a private inventor worksheet** that captures how the invention works, how it differs from the closest alternatives, a worked example, who contributed, and the dates that matter. You bring the worksheet to a patent attorney, so the first meeting starts with substance instead of background.
 
 If you'd like something to share with a co-founder or investor, it can also produce an optional **summary** with technical details left out.
@@ -36,22 +36,23 @@ Built by [Tchakerian Law](https://tchakerianlaw.com/), fractional in-house IP co
 
 | | Private inventor worksheet | Shareable summary (optional) |
 |---|---|---|
-| Purpose | Your record, to bring to a patent attorney | Something to show a co-founder or investor |
-| Layout | Simple view on top (outlook, quick answers, next steps); full detail one click below | One page |
+| Purpose | Your record, to bring to a patent attorney | A founder-prepared overview for a co-founder or investor |
+| Layout | Simple view on top ("worth discussing with patent counsel" level, quick answers, next steps); full detail one click below | One page |
 | Technical details | Yes, in your own words | Left out |
-| Timing, ownership and inventorship issues | Yes | Left out unless you opt in |
-| Label | Private & confidential | "Technical details omitted. Review before sharing." |
+| Ratings, timing, ownership, inventorship, filing status | Yes | Never included |
+| Label | Private & confidential | "Founder-prepared overview" (these topics are out of scope) |
 
 Keep the worksheet private. Bring it to a patent attorney **after** the attorney has cleared conflicts and agreed to receive it, and use an NDA before sharing technical details with anyone else.
 
 ## Your information
 
 - The skill runs inside **your own** AI assistant account. It's a set of instructions and templates, not an offline program. Your conversation is processed by your AI provider under its terms. Tchakerian Law never sees what you type.
+- **Use an AI account your organization has approved for invention disclosures.** If you're unsure, start with a non-confidential description and leave specs and internal documents out. Your AI provider processes what you submit. Never enter an employer's or anyone else's confidential material.
 - The skill does not search the web for your invention.
-- The skill won't point you to specific patents, papers or competing products. It uses general, technology-area guidance to ask sharper questions, and leaves any prior-art search to your patent attorney.
+- The skill records the alternatives you already know of, in your words. It doesn't generate unverified citations to patents, papers or products, and it doesn't send your invention to search services. Bring the references you know of to your patent counsel; any search belongs there.
 - If your invention is sensitive, check whether your account allows your conversations to be used for model training, and switch that off if you can. Never share a public link to the chat.
 
-**Is describing my invention to an AI tool a "public disclosure"?** No court has decided this yet. Prior art has to be available to the public, and a private conversation under a provider's normal terms generally isn't. The clearer risks are publicly shared chat links, and countries with no grace period (much of the world outside the US). If you're about to launch, or the invention is highly sensitive, talk to a patent attorney before putting details into any AI tool.
+**Is describing my invention to an AI tool a "public disclosure"?** As of December 2026, the question is unsettled. The clearer risks are publicly shared chat links, and countries with no grace period (much of the world outside the US). If you're about to launch, or the invention is highly sensitive, talk to a patent attorney before putting details into any AI tool.
 
 ## Install
 
@@ -60,7 +61,7 @@ Keep the worksheet private. Bring it to a patent attorney **after** the attorney
 2. Add it as a skill in Claude's settings. Skills must be enabled for your account.
 3. Start a chat and say: *"Screen my invention"* or *"Help me find what's patentable in what we've built."*
 
-**Tip:** if you have a write-up, blog post or spec, attach it as a PDF rather than pasting a link. Many sites block AI assistants from opening links.
+**Tip:** if you have a write-up or blog post you're allowed to share with your AI account, attach it as a PDF rather than pasting a link. Many sites block AI assistants from opening links. Read "Your information" above first.
 
 **Claude Code**
 ```bash
@@ -88,7 +89,7 @@ dist/invention-screener.zip           ready-to-upload skill
 
 ## Ready to talk to a patent attorney?
 
-Email **shant@tchakerianlaw.com** to book a call. Please don't send the worksheet or other confidential details before you've spoken.
+Email **shant@tchakerianlaw.com** to book a call. For scheduling, send only your name, company and contact information. Wait until we clear conflicts and invite you to send the worksheet.
 
 ## License
 

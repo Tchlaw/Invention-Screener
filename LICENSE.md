@@ -26,7 +26,7 @@ GitHub's Terms of Service let users view and fork public repositories on GitHub.
 
 ## 3. No legal advice, and no attorney-client relationship
 
-The Software provides general information only. It is not legal advice, a patentability opinion, or a prior-art search. Using it, or sending its output to Tchakerian Law, does not create an attorney-client relationship. Any relationship is formed only by a signed engagement letter.
+The Software provides general information only. It is not legal advice, a patentability opinion, or a prior-art search. Using it, or sending its output to Tchakerian Law, does not create an attorney-client relationship. Any relationship is formed only by a signed engagement letter. For scheduling, send only your name, company and contact information. Wait until we clear conflicts and invite you to send the worksheet.
 
 ## 4. No warranty; limitation of liability
 

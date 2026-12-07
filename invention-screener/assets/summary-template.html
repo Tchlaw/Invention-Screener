@@ -8,7 +8,7 @@
   - Rating classes: r-green | r-yellow | r-red | r-na  (labels: Green | Yellow | Red | Not enough info)
   - Timing classes (see references/screening-framework.md): t-ok | t-watch | t-urgent
   - This is the OPTIONAL shareable summary. Omit all technical implementation details.
-  - Timing, ownership and inventorship content is EXCLUDED unless the user opted in.
+  - NEVER include ratings, levels, timing, ownership, inventorship, prior-art or filing-status content.
   - Do NOT change the styles, logo, notices, advertising footer or contact details.
   - Remove all instruction comments, including this block, when done.
 -->
@@ -129,57 +129,22 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
   </div>
 
   <div class="title">
-    <span class="eyebrow">Invention screen summary</span>
-    <h1>{{INVENTION_TITLE}}</h1>
-    <p class="muted">{{PREPARED_FOR_LINE}}</p>  <!-- Title and this line: product area only, never a word hinting at the mechanism. -->
+    <span class="eyebrow">Founder-prepared overview</span>
+    <h1>{{INVENTION_TITLE}}</h1>  <!-- Product area only, never a word hinting at the mechanism. -->
+    <p class="muted">{{PREPARED_FOR_LINE}}</p>  <!-- e.g., "Prepared by Acme Robotics" -->
   </div>
 
-  <p class="notice"><strong>Technical details omitted. Review before sharing.</strong> This is a self-guided screening summary produced by an AI tool from the user's own answers. It is general information, not legal advice or a patentability opinion. No prior-art search was done, and no attorney has reviewed it. Using the tool does not create an attorney-client relationship with Tchakerian Law.</p>
+  <p class="notice"><strong>Founder-prepared overview. Ownership, inventorship, prior art and filing status are outside the scope of this summary.</strong> It was produced with a self-guided AI tool from the founder's own answers. It is not legal advice, a patentability opinion or a review by an attorney, and it contains no technical implementation details.</p>
 
   <section class="card summary" aria-labelledby="s-summary">
-    <h2 id="s-summary">Summary</h2>
-    <p class="pitch">{{HIGH_LEVEL_SUMMARY}}</p>  <!-- 2–3 sentences: problem, field, type of advantage. No mechanism, steps, architecture, formulas, parameters or materials. -->
-    <div class="badges">
-      <div class="badge readiness"><span class="label">Readiness</span><span class="value">{{READINESS_LEVEL}}</span></div>
-      <!-- OPTIONAL (include only if the user opted in to timing): -->
-      <div class="badge {{TIMING_CLASS}}"><span class="label">Timing</span><span class="value">{{TIMING_STATUS}}</span></div>
-      <!-- /OPTIONAL -->
-    </div>
-    <p>{{READINESS_EXPLANATION}}</p>  <!-- If an excluded issue would materially change how a reader sees the rating, add: "Some diligence items are being reviewed separately." Don't name the issue. -->
-    <p class="next"><strong>Next step:</strong> {{TOP_NEXT_STEP}}</p>  <!-- Keep generic if timing/ownership items were excluded. -->
-  </section>
-
-  <!-- OPTIONAL (include only if the user opted in to timing details) -->
-  <section class="timing {{TIMING_CLASS}}" aria-labelledby="s-timing">
-    <span class="eyebrow" style="color:inherit">Timing &amp; filings</span>
-    <h2 id="s-timing" style="font-size:20px;line-height:28px">{{TIMING_STATUS}}</h2>
-    <p>{{TIMING_DETAIL}}</p>
-    <!-- Secondary timing flags: delete this list if there are none -->
-    <ul class="plain" style="color:var(--ink);font-size:15px">
-      <!-- REPEAT: one line per secondary flag, e.g. "Also: pitch decks shared without an NDA in the past 2 months may matter." -->
-      <li>{{TIMING_FLAG}}</li>
-      <!-- /REPEAT -->
-    </ul>
-    
-  </section>
-  <!-- /OPTIONAL -->
-
-  <section aria-labelledby="s-factors">
-    <h2 id="s-factors" style="font-size:24px;line-height:30px;font-weight:600;margin-bottom:16px">How it screens</h2>
-    <div class="factors">
-      <!-- REPEAT: always include Patent eligibility · Difference from known alternatives · Non-obviousness signals · Technical detail · Business value. Include Ownership, Inventorship and Timing and filings ONLY if the user opted in to each one separately. Reasons must not reveal the mechanism. -->
-      <article class="factor">
-        <header><h3>{{FACTOR_NAME}}</h3><span class="pill {{RATING_CLASS}}">{{RATING_LABEL}}</span></header>
-        <p>{{FACTOR_REASON}}</p>
-      </article>
-      <!-- /REPEAT -->
-    </div>
+    <h2 id="s-summary">What it is</h2>
+    <p class="pitch">{{HIGH_LEVEL_SUMMARY}}</p>  <!-- 2–3 sentences: problem, field, type of advantage. No mechanism, steps, architecture, formulas, parameters or materials. No ratings or assessments. -->
   </section>
 
   <section class="card" aria-labelledby="s-next">
     <h2 id="s-next">What the team is working on next</h2>
     <ul class="plain">
-      <!-- REPEAT: 3–5 high-level items, e.g., "Document the step-by-step design and a worked example". No technical specifics. -->
+      <!-- REPEAT: 2–4 high-level product or documentation items, e.g., "Documenting the design and a worked example". No technical specifics, and nothing about ownership, timing, filings or prior art. -->
       <li>{{NEXT_ITEM}}</li>
       <!-- /REPEAT -->
     </ul>
@@ -187,15 +152,15 @@ th{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 
   <section class="cta" aria-labelledby="s-cta">
     <h2 id="s-cta">Want a patent attorney to review it?</h2>
-    <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. Please don't email confidential technical details before you've spoken.</p>
+    <p>Book a call with Shant Tchakerian at Tchakerian Law to talk through your invention and options. For scheduling, send only your name, company and contact information. Wait until we clear conflicts and invite you to send any details.</p>
     <a class="btn" href="mailto:shant@tchakerianlaw.com?subject={{MAILTO_SUBJECT}}">Book a call: shant@tchakerianlaw.com</a>
     <small>Contacting Tchakerian Law does not create an attorney-client relationship. Any engagement requires a signed engagement letter.</small>
   </section>
 
   <footer>
-    <p><strong style="color:var(--ink)">Attorney advertising.</strong> This summary was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account. Ratings reflect only the information the user entered and were produced by an AI model. They may be incomplete or wrong. No outcome is promised or implied. Patent rights depend on facts, prior art and law this tool does not evaluate. Rules differ outside the United States.</p>
+    <p><strong style="color:var(--ink)">Attorney advertising.</strong> This overview was generated by the Invention Screener, a free self-guided tool provided by Tchakerian Law that runs in the user's own AI assistant account, from the founder's own answers. No outcome is promised or implied.</p>
     <address>Tchakerian Law · Shant Tchakerian, attorney responsible for this content<br>1146 N Central Ave #393, Glendale, CA 91202 · <a href="mailto:shant@tchakerianlaw.com">shant@tchakerianlaw.com</a> · <a href="https://tchakerianlaw.com/">tchakerianlaw.com</a></address>
-    <p>Invention Screener v1.4.1 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
+    <p>Invention Screener v1.5 · © 2026 Tchakerian Law. Free for inventors and companies to use on their own inventions. See the license at github.com/Tchlaw/Invention-Screener.</p>
   </footer>
 
 </main>

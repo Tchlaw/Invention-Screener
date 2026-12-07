@@ -2,7 +2,7 @@
 
 Ask 2–4 questions per turn. Rounds with more questions (Discovery, Round 4) take two turns. Use the founder's own words back to them. When an answer is vague, show what "specific" looks like with a short example, then move on. Every "I don't know" becomes a gap, not a dead end.
 
-**Standing rule:** whenever the founder mentions an earlier patent filing, or a demo, launch, pitch, pilot, sale or offer from the past ~12 months, or one coming up, flag it right away (see "Flag deadlines immediately" in the framework). Capture the event facts, then continue.
+**Standing rule:** flag relevant disclosures, sales, offers and earlier filings whenever they occurred, and any coming up, right away (see "Flag deadlines immediately" in the framework). Capture the event facts, then continue.
 
 ---
 
